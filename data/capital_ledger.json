@@ -6,7 +6,7 @@
     "LONG"
   ],
   "start_date": "2026-09-24",
-  "cash": 1845766.3959441266,
+  "cash": 1374168.756349714,
   "open_positions": {
     "1762.T|LONG|2026-10-23": {
       "ticker": "1762.T",
@@ -16,10 +16,10 @@
       "entry_price": 4135.0,
       "invested": 483913.0,
       "shares": 117.0285,
-      "last_price_date": "2026-11-29",
-      "last_price": 4610.0,
-      "unrealized": 55589.0,
-      "unrealized_pct": 11.49,
+      "last_price_date": "2026-12-01",
+      "last_price": 4325.0,
+      "unrealized": 22235.0,
+      "unrealized_pct": 4.59,
       "caution": false
     },
     "1870.T|LONG|2026-10-23": {
@@ -30,10 +30,10 @@
       "entry_price": 2098.0,
       "invested": 483913.0,
       "shares": 230.6543,
-      "last_price_date": "2026-11-29",
-      "last_price": 2205.0,
-      "unrealized": 24680.0,
-      "unrealized_pct": 5.1,
+      "last_price_date": "2026-12-01",
+      "last_price": 2176.0,
+      "unrealized": 17991.0,
+      "unrealized_pct": 3.72,
       "caution": false
     },
     "5480.T|LONG|2026-11-05": {
@@ -44,10 +44,10 @@
       "entry_price": 5460.0,
       "invested": 477141.0,
       "shares": 87.3885,
-      "last_price_date": "2026-11-29",
-      "last_price": 5370.0,
-      "unrealized": -7865.0,
-      "unrealized_pct": -1.65,
+      "last_price_date": "2026-12-01",
+      "last_price": 5350.0,
+      "unrealized": -9613.0,
+      "unrealized_pct": -2.01,
       "caution": false
     },
     "8877.T|LONG|2026-11-05": {
@@ -58,10 +58,10 @@
       "entry_price": 5080.0,
       "invested": 477141.0,
       "shares": 93.9255,
-      "last_price_date": "2026-11-29",
-      "last_price": 5010.0,
-      "unrealized": -6575.0,
-      "unrealized_pct": -1.38,
+      "last_price_date": "2026-12-01",
+      "last_price": 5000.0,
+      "unrealized": -7514.0,
+      "unrealized_pct": -1.57,
       "caution": false
     },
     "1826.T|LONG|2026-11-09": {
@@ -72,10 +72,10 @@
       "entry_price": 1068.0,
       "invested": 476504.0,
       "shares": 446.1651,
-      "last_price_date": "2026-11-29",
-      "last_price": 1063.0,
-      "unrealized": -2231.0,
-      "unrealized_pct": -0.47,
+      "last_price_date": "2026-12-01",
+      "last_price": 1071.0,
+      "unrealized": 1338.0,
+      "unrealized_pct": 0.28,
       "caution": false
     },
     "4635.T|LONG|2026-11-27": {
@@ -86,10 +86,24 @@
       "entry_price": 2510.0,
       "invested": 471598.0,
       "shares": 187.8875,
-      "last_price_date": "2026-11-29",
-      "last_price": 2594.0,
-      "unrealized": 15783.0,
-      "unrealized_pct": 3.35,
+      "last_price_date": "2026-12-01",
+      "last_price": 2621.0,
+      "unrealized": 20856.0,
+      "unrealized_pct": 4.42,
+      "caution": false
+    },
+    "256A.T|LONG|2026-11-30": {
+      "ticker": "256A.T",
+      "name": "飛島ホールディングス",
+      "signal": "LONG",
+      "entry_date": "2026-11-30",
+      "entry_price": 2455.0,
+      "invested": 471598.0,
+      "shares": 192.0968,
+      "last_price_date": "2026-12-01",
+      "last_price": 2399.0,
+      "unrealized": -10757.0,
+      "unrealized_pct": -2.28,
       "caution": false
     }
   },
@@ -333,6 +347,6 @@
     "5013.T|LONG|2026-11-17",
     "7126.T|LONG|2026-11-17"
   ],
-  "last_synced_at": "2026-11-30",
+  "last_synced_at": "2026-12-01",
   "period_year": 2026
 }
