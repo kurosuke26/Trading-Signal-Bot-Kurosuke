@@ -1501,7 +1501,7 @@
   "signal_date": "2026-11-18",
   "hold": 10,
   "stop": "ma25",
-  "state": "open",
+  "state": "closed",
   "signal": {
    "ticker": "2269.T",
    "name": "明治ホールディングス",
@@ -1519,12 +1519,18 @@
   "earnings_date": null,
   "entry_date": "2026-11-19",
   "entry_price": 4669.0,
-  "last_date": "2026-12-02",
+  "last_date": "2026-12-03",
   "last_price": NaN,
-  "held_days": 9,
+  "held_days": 10,
   "stop_level": null,
   "unrealized_pct": NaN,
-  "last_day_tomorrow": true
+  "last_day_tomorrow": true,
+  "exit_date": "2026-12-03",
+  "exit_price": NaN,
+  "exit_reason": "保有10営業日目の引け",
+  "return_pct": NaN,
+  "market_return_pct": 0.48,
+  "excess_pct": NaN
  },
  {
   "kind": "REVISION",
@@ -1533,7 +1539,7 @@
   "signal_date": "2026-11-18",
   "hold": 10,
   "stop": "ma25",
-  "state": "open",
+  "state": "closed",
   "signal": {
    "ticker": "4972.T",
    "name": "綜研化学",
@@ -1558,12 +1564,18 @@
   "earnings_date": null,
   "entry_date": "2026-11-19",
   "entry_price": 5110.0,
-  "last_date": "2026-12-02",
+  "last_date": "2026-12-03",
   "last_price": NaN,
-  "held_days": 9,
+  "held_days": 10,
   "stop_level": null,
   "unrealized_pct": NaN,
-  "last_day_tomorrow": true
+  "last_day_tomorrow": true,
+  "exit_date": "2026-12-03",
+  "exit_price": NaN,
+  "exit_reason": "保有10営業日目の引け",
+  "return_pct": NaN,
+  "market_return_pct": 0.48,
+  "excess_pct": NaN
  },
  {
   "kind": "PULLBACK",
@@ -1772,9 +1784,9 @@
   "earnings_date": null,
   "entry_date": "2026-11-24",
   "entry_price": 5110.0,
-  "last_date": "2026-12-02",
+  "last_date": "2026-12-03",
   "last_price": NaN,
-  "held_days": 7,
+  "held_days": 8,
   "stop_level": null,
   "unrealized_pct": NaN,
   "last_day_tomorrow": false
@@ -1804,9 +1816,9 @@
   "earnings_date": null,
   "entry_date": "2026-11-24",
   "entry_price": 7050.0,
-  "last_date": "2026-12-02",
+  "last_date": "2026-12-03",
   "last_price": NaN,
-  "held_days": 7,
+  "held_days": 8,
   "stop_level": null,
   "unrealized_pct": NaN,
   "last_day_tomorrow": false
@@ -1836,9 +1848,9 @@
   "earnings_date": null,
   "entry_date": "2026-11-25",
   "entry_price": 2555.0,
-  "last_date": "2026-12-02",
+  "last_date": "2026-12-03",
   "last_price": NaN,
-  "held_days": 6,
+  "held_days": 7,
   "stop_level": null,
   "unrealized_pct": NaN,
   "last_day_tomorrow": false
@@ -2158,9 +2170,9 @@
   "earnings_date": null,
   "entry_date": "2026-11-26",
   "entry_price": 3905.0,
-  "last_date": "2026-12-02",
+  "last_date": "2026-12-03",
   "last_price": NaN,
-  "held_days": 5,
+  "held_days": 6,
   "stop_level": null,
   "unrealized_pct": NaN,
   "last_day_tomorrow": false
@@ -2298,9 +2310,9 @@
   "earnings_date": null,
   "entry_date": "2026-11-27",
   "entry_price": 770.0,
-  "last_date": "2026-12-02",
+  "last_date": "2026-12-03",
   "last_price": NaN,
-  "held_days": 4,
+  "held_days": 5,
   "stop_level": null,
   "unrealized_pct": NaN,
   "last_day_tomorrow": false
@@ -2368,9 +2380,9 @@
   "earnings_date": null,
   "entry_date": "2026-11-27",
   "entry_price": 1400.0,
-  "last_date": "2026-12-02",
+  "last_date": "2026-12-03",
   "last_price": NaN,
-  "held_days": 4,
+  "held_days": 5,
   "stop_level": null,
   "unrealized_pct": NaN,
   "last_day_tomorrow": false
@@ -2405,9 +2417,9 @@
   "earnings_date": null,
   "entry_date": "2026-11-27",
   "entry_price": 1400.0,
-  "last_date": "2026-12-02",
+  "last_date": "2026-12-03",
   "last_price": NaN,
-  "held_days": 4,
+  "held_days": 5,
   "stop_level": null,
   "unrealized_pct": NaN,
   "last_day_tomorrow": false
@@ -2419,7 +2431,7 @@
   "signal_date": "2026-12-01",
   "hold": 10,
   "stop": "ma25",
-  "state": "pending_entry",
+  "state": "open",
   "signal": {
    "ticker": "4694.T",
    "name": "ビー・エム・エル",
@@ -2434,6 +2446,14 @@
    "atr": 89.59,
    "already_holding": false
   },
-  "earnings_date": null
+  "earnings_date": null,
+  "entry_date": "2026-12-02",
+  "entry_price": 3820.0,
+  "last_date": "2026-12-03",
+  "last_price": NaN,
+  "held_days": 2,
+  "stop_level": null,
+  "unrealized_pct": NaN,
+  "last_day_tomorrow": false
  }
 ]
