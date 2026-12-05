@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-28T11:07:59.439821+00:00",
+  "generated_at_utc": "2026-12-05T11:20:35.605719+00:00",
   "sector_count": 33,
   "sectors": {
     "3200": {
@@ -113,11 +113,11 @@
     "5250": {
       "sector_name": "情報・通信業",
       "per_avg": 52.3,
-      "per_count": 504,
+      "per_count": 503,
       "pbr_avg": 3.28,
-      "pbr_count": 541,
+      "pbr_count": 540,
       "roe_avg": 9.2,
-      "roe_count": 541
+      "roe_count": 540
     },
     "3550": {
       "sector_name": "金属製品",
@@ -193,12 +193,12 @@
     },
     "6100": {
       "sector_name": "小売業",
-      "per_avg": 48.1,
-      "per_count": 279,
-      "pbr_avg": 3.21,
-      "pbr_count": 300,
-      "roe_avg": 2.3,
-      "roe_count": 305
+      "per_avg": 48.3,
+      "per_count": 277,
+      "pbr_avg": 3.22,
+      "pbr_count": 298,
+      "roe_avg": 2.2,
+      "roe_count": 303
     },
     "5200": {
       "sector_name": "倉庫・運輸関連業",
