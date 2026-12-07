@@ -2599,5 +2599,36 @@
    "already_holding": false
   },
   "earnings_date": null
+ },
+ {
+  "kind": "REVISION",
+  "ticker": "5845.T",
+  "name": "全保連",
+  "signal_date": "2026-12-04",
+  "hold": 10,
+  "stop": "ma25",
+  "state": "pending_entry",
+  "signal": {
+   "ticker": "5845.T",
+   "name": "全保連",
+   "close": 1336.0,
+   "ma25": 1220.4,
+   "ma75": 1211.6,
+   "rsi": 73.5,
+   "ret1_pct": 6.97,
+   "ret5_pct": 8.62,
+   "ret120_pct": 33.6,
+   "vol_ratio": 6.06,
+   "atr": 32.06,
+   "revision": {
+    "item": "営業利益",
+    "change_pct": 11.3,
+    "source": "XBRL",
+    "title": "通期業績予想の上方修正、並びに期末配当予想の修正（増配）に関するお知らせ",
+    "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261203591531.pdf"
+   },
+   "already_holding": false
+  },
+  "earnings_date": null
  }
 ]

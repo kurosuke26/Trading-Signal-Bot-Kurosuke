@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-05T02:04:20.047967+00:00",
+ "generated_at_utc": "2026-12-07T01:47:03.425163+00:00",
  "date": "2026-12-04",
  "regime": {
   "date": "2026-12-04",
@@ -40,7 +40,7 @@
      "vol_ratio": 1.31,
      "atr": 329.25,
      "rank": 0.12740851590971558,
-     "already_holding": false
+     "already_holding": true
     }
    ]
   },
@@ -67,7 +67,7 @@
      "vol_ratio": 6.06,
      "atr": 32.06,
      "rank": 6.0629716367421285,
-     "already_holding": false
+     "already_holding": true
     },
     {
      "ticker": "8057.T",
@@ -82,7 +82,7 @@
      "vol_ratio": 3.26,
      "atr": 70.14,
      "rank": 3.2618025751072963,
-     "already_holding": false
+     "already_holding": true
     },
     {
      "ticker": "9742.T",
@@ -97,7 +97,7 @@
      "vol_ratio": 2.55,
      "atr": 82.31,
      "rank": 2.5453961112003856,
-     "already_holding": false
+     "already_holding": true
     },
     {
      "ticker": "9401.T",
@@ -112,7 +112,7 @@
      "vol_ratio": 2.31,
      "atr": 158.95,
      "rank": 2.3118270839084754,
-     "already_holding": false
+     "already_holding": true
     },
     {
      "ticker": "2117.T",
@@ -127,7 +127,7 @@
      "vol_ratio": 2.31,
      "atr": 50.26,
      "rank": 2.31166518254675,
-     "already_holding": false
+     "already_holding": true
     }
    ]
   },
@@ -139,8 +139,40 @@
     "regime": false
    },
    "skipped_by_regime": false,
-   "total_hits": 0,
-   "top": []
+   "total_hits": 1,
+   "top": [
+    {
+     "ticker": "5845.T",
+     "name": "全保連",
+     "close": 1336.0,
+     "ma25": 1220.4,
+     "ma75": 1211.6,
+     "rsi": 73.5,
+     "ret1_pct": 6.97,
+     "ret5_pct": 8.62,
+     "ret120_pct": 33.6,
+     "vol_ratio": 6.06,
+     "atr": 32.06,
+     "rank": 0.06965572457966362,
+     "disclosures": [
+      {
+       "title": "通期業績予想の上方修正、並びに期末配当予想の修正（増配）に関するお知らせ",
+       "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261203591531.pdf",
+       "url_xbrl": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/091220261203591531.zip",
+       "disc_date": "2026-12-04",
+       "title_up": true
+      }
+     ],
+     "revision": {
+      "item": "営業利益",
+      "change_pct": 11.3,
+      "source": "XBRL",
+      "title": "通期業績予想の上方修正、並びに期末配当予想の修正（増配）に関するお知らせ",
+      "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261203591531.pdf"
+     },
+     "already_holding": false
+    }
+   ]
   }
  },
  "exits_next_open": [],
@@ -618,6 +650,37 @@
     "already_holding": false
    },
    "earnings_date": null
+  },
+  {
+   "kind": "REVISION",
+   "ticker": "5845.T",
+   "name": "全保連",
+   "signal_date": "2026-12-04",
+   "hold": 10,
+   "stop": "ma25",
+   "state": "pending_entry",
+   "signal": {
+    "ticker": "5845.T",
+    "name": "全保連",
+    "close": 1336.0,
+    "ma25": 1220.4,
+    "ma75": 1211.6,
+    "rsi": 73.5,
+    "ret1_pct": 6.97,
+    "ret5_pct": 8.62,
+    "ret120_pct": 33.6,
+    "vol_ratio": 6.06,
+    "atr": 32.06,
+    "revision": {
+     "item": "営業利益",
+     "change_pct": 11.3,
+     "source": "XBRL",
+     "title": "通期業績予想の上方修正、並びに期末配当予想の修正（増配）に関するお知らせ",
+     "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261203591531.pdf"
+    },
+    "already_holding": false
+   },
+   "earnings_date": null
   }
  ],
  "performance": {
@@ -645,7 +708,7 @@
    "label": "③ 上方修正後の継続",
    "closed": 11,
    "open": 1,
-   "pending_entry": 0,
+   "pending_entry": 1,
    "win_rate_pct": 9.1,
    "avg_return_pct": NaN,
    "payoff_ratio": 0.83,

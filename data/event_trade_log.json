@@ -3864,5 +3864,38 @@
   "stop": 3598.86,
   "last_price": 4210.0,
   "last_price_date": "2026-12-04"
+ },
+ {
+  "series": "DIVIDEND_HIKE",
+  "ticker": "5592.T",
+  "name": "Ｇ－くすりの窓口",
+  "signal_date": "2026-12-04",
+  "reason": "期末配当予想の修正（増配）に関するお知らせ",
+  "disclosure_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261203591157.pdf",
+  "atr_at_signal": 85.1089,
+  "market_level_at_signal": 1.025992714915907,
+  "state": "pending_entry"
+ },
+ {
+  "series": "DIVIDEND_HIKE",
+  "ticker": "9678.T",
+  "name": "カナモト",
+  "signal_date": "2026-12-04",
+  "reason": "配当予想の修正(増配)に関するお知らせ",
+  "disclosure_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261204591734.pdf",
+  "atr_at_signal": 123.4169,
+  "market_level_at_signal": 1.025992714915907,
+  "state": "pending_entry"
+ },
+ {
+  "series": "DIVIDEND_HIKE",
+  "ticker": "9069.T",
+  "name": "センコーグループＨＤ",
+  "signal_date": "2026-12-04",
+  "reason": "（訂正）「2027年３月期中間期の特別利益計上、業績予想との差異・修正及び中間配当・期末配当予想の増配に関するお知らせ」の一部訂正について",
+  "disclosure_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261201590307.pdf",
+  "atr_at_signal": 57.5487,
+  "market_level_at_signal": 1.025992714915907,
+  "state": "pending_entry"
  }
 ]
