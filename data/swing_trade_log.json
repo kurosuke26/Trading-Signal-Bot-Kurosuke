@@ -1766,7 +1766,7 @@
   "signal_date": "2026-11-20",
   "hold": 10,
   "stop": "ma25",
-  "state": "open",
+  "state": "closed",
   "signal": {
    "ticker": "8725.T",
    "name": "ＭＳ＆ＡＤインシュアランスグループホールディングス",
@@ -1784,12 +1784,18 @@
   "earnings_date": null,
   "entry_date": "2026-11-24",
   "entry_price": 5110.0,
-  "last_date": "2026-12-04",
-  "last_price": 5454.0,
-  "held_days": 9,
+  "last_date": "2026-12-08",
+  "last_price": 5385.0,
+  "held_days": 10,
   "stop_level": 5262.3,
   "unrealized_pct": 6.73,
-  "last_day_tomorrow": true
+  "last_day_tomorrow": true,
+  "exit_date": "2026-12-07",
+  "exit_price": 5394.0,
+  "exit_reason": "保有10営業日目の引け",
+  "return_pct": 5.26,
+  "market_return_pct": 4.45,
+  "excess_pct": 0.81
  },
  {
   "kind": "PULLBACK",
@@ -1798,7 +1804,7 @@
   "signal_date": "2026-11-20",
   "hold": 10,
   "stop": "ma25",
-  "state": "open",
+  "state": "closed",
   "signal": {
    "ticker": "8630.T",
    "name": "ＳＯＭＰＯホールディングス",
@@ -1816,12 +1822,18 @@
   "earnings_date": null,
   "entry_date": "2026-11-24",
   "entry_price": 7050.0,
-  "last_date": "2026-12-04",
-  "last_price": 7367.0,
-  "held_days": 9,
+  "last_date": "2026-12-08",
+  "last_price": 7268.0,
+  "held_days": 10,
   "stop_level": 7151.8,
   "unrealized_pct": 4.5,
-  "last_day_tomorrow": true
+  "last_day_tomorrow": true,
+  "exit_date": "2026-12-07",
+  "exit_price": 7299.0,
+  "exit_reason": "保有10営業日目の引け",
+  "return_pct": 3.23,
+  "market_return_pct": 4.45,
+  "excess_pct": -1.22
  },
  {
   "kind": "PULLBACK",
@@ -1830,7 +1842,7 @@
   "signal_date": "2026-11-24",
   "hold": 10,
   "stop": "ma25",
-  "state": "open",
+  "state": "closed",
   "signal": {
    "ticker": "8237.T",
    "name": "松屋",
@@ -1848,12 +1860,18 @@
   "earnings_date": null,
   "entry_date": "2026-11-25",
   "entry_price": 2555.0,
-  "last_date": "2026-12-04",
-  "last_price": 2791.0,
-  "held_days": 8,
+  "last_date": "2026-12-08",
+  "last_price": 3015.0,
+  "held_days": 10,
   "stop_level": 2723.0,
   "unrealized_pct": 9.24,
-  "last_day_tomorrow": false
+  "last_day_tomorrow": false,
+  "exit_date": "2026-12-08",
+  "exit_price": 3015.0,
+  "exit_reason": "保有10営業日目の引け",
+  "return_pct": 17.7,
+  "market_return_pct": 3.35,
+  "excess_pct": 14.35
  },
  {
   "kind": "PULLBACK",
@@ -2170,12 +2188,12 @@
   "earnings_date": null,
   "entry_date": "2026-11-26",
   "entry_price": 3905.0,
-  "last_date": "2026-12-04",
-  "last_price": 4630.0,
-  "held_days": 7,
-  "stop_level": 3853.0,
-  "unrealized_pct": 18.57,
-  "last_day_tomorrow": false
+  "last_date": "2026-12-08",
+  "last_price": 4640.0,
+  "held_days": 9,
+  "stop_level": 3938.4,
+  "unrealized_pct": 18.82,
+  "last_day_tomorrow": true
  },
  {
   "kind": "PULLBACK",
@@ -2292,7 +2310,7 @@
   "signal_date": "2026-11-26",
   "hold": 10,
   "stop": "ma25",
-  "state": "open",
+  "state": "exit_next_open",
   "signal": {
    "ticker": "6557.T",
    "name": "ＡＩＡＩグループ",
@@ -2310,11 +2328,11 @@
   "earnings_date": null,
   "entry_date": "2026-11-27",
   "entry_price": 770.0,
-  "last_date": "2026-12-04",
-  "last_price": 857.0,
-  "held_days": 6,
+  "last_date": "2026-12-08",
+  "last_price": 832.0,
+  "held_days": 8,
   "stop_level": 830.7,
-  "unrealized_pct": 11.3,
+  "unrealized_pct": 8.05,
   "last_day_tomorrow": false
  },
  {
@@ -2380,11 +2398,11 @@
   "earnings_date": null,
   "entry_date": "2026-11-27",
   "entry_price": 1400.0,
-  "last_date": "2026-12-04",
-  "last_price": 1397.0,
-  "held_days": 6,
-  "stop_level": 1281.6,
-  "unrealized_pct": -0.21,
+  "last_date": "2026-12-08",
+  "last_price": 1405.0,
+  "held_days": 8,
+  "stop_level": 1293.9,
+  "unrealized_pct": 0.36,
   "last_day_tomorrow": false
  },
  {
@@ -2417,11 +2435,11 @@
   "earnings_date": null,
   "entry_date": "2026-11-27",
   "entry_price": 1400.0,
-  "last_date": "2026-12-04",
-  "last_price": 1397.0,
-  "held_days": 6,
-  "stop_level": 1281.6,
-  "unrealized_pct": -0.21,
+  "last_date": "2026-12-08",
+  "last_price": 1405.0,
+  "held_days": 8,
+  "stop_level": 1293.9,
+  "unrealized_pct": 0.36,
   "last_day_tomorrow": false
  },
  {
@@ -2449,11 +2467,11 @@
   "earnings_date": null,
   "entry_date": "2026-12-02",
   "entry_price": 3820.0,
-  "last_date": "2026-12-04",
-  "last_price": 3930.0,
-  "held_days": 3,
-  "stop_level": 3891.0,
-  "unrealized_pct": 2.88,
+  "last_date": "2026-12-08",
+  "last_price": 3965.0,
+  "held_days": 5,
+  "stop_level": 3903.4,
+  "unrealized_pct": 3.8,
   "last_day_tomorrow": false
  },
  {
@@ -2463,7 +2481,7 @@
   "signal_date": "2026-12-04",
   "hold": 10,
   "stop": "ma25",
-  "state": "pending_entry",
+  "state": "closed",
   "signal": {
    "ticker": "7974.T",
    "name": "任天堂",
@@ -2478,7 +2496,18 @@
    "atr": 329.25,
    "already_holding": false
   },
-  "earnings_date": null
+  "earnings_date": null,
+  "entry_date": "2026-12-07",
+  "entry_price": 8688.0,
+  "last_date": "2026-12-08",
+  "last_price": 8401.0,
+  "exit_date": "2026-12-08",
+  "exit_price": 8598.0,
+  "exit_reason": "終値が25日線割れの基準を下回った→翌営業日の始値",
+  "held_days": 2,
+  "return_pct": -1.34,
+  "market_return_pct": -0.12,
+  "excess_pct": -1.22
  },
  {
   "kind": "BREAKOUT",
@@ -2487,7 +2516,7 @@
   "signal_date": "2026-12-04",
   "hold": 10,
   "stop": "ma25",
-  "state": "pending_entry",
+  "state": "open",
   "signal": {
    "ticker": "5845.T",
    "name": "全保連",
@@ -2502,7 +2531,15 @@
    "atr": 32.06,
    "already_holding": false
   },
-  "earnings_date": null
+  "earnings_date": null,
+  "entry_date": "2026-12-07",
+  "entry_price": 1356.0,
+  "last_date": "2026-12-08",
+  "last_price": 1342.0,
+  "held_days": 2,
+  "stop_level": 1235.1,
+  "unrealized_pct": -1.03,
+  "last_day_tomorrow": false
  },
  {
   "kind": "BREAKOUT",
@@ -2511,7 +2548,7 @@
   "signal_date": "2026-12-04",
   "hold": 10,
   "stop": "ma25",
-  "state": "pending_entry",
+  "state": "open",
   "signal": {
    "ticker": "8057.T",
    "name": "内田洋行",
@@ -2526,7 +2563,15 @@
    "atr": 70.14,
    "already_holding": false
   },
-  "earnings_date": null
+  "earnings_date": null,
+  "entry_date": "2026-12-07",
+  "entry_price": 2656.0,
+  "last_date": "2026-12-08",
+  "last_price": 2735.0,
+  "held_days": 2,
+  "stop_level": 2489.1,
+  "unrealized_pct": 2.97,
+  "last_day_tomorrow": false
  },
  {
   "kind": "BREAKOUT",
@@ -2535,7 +2580,7 @@
   "signal_date": "2026-12-04",
   "hold": 10,
   "stop": "ma25",
-  "state": "pending_entry",
+  "state": "open",
   "signal": {
    "ticker": "9742.T",
    "name": "アイネス",
@@ -2550,7 +2595,15 @@
    "atr": 82.31,
    "already_holding": false
   },
-  "earnings_date": null
+  "earnings_date": null,
+  "entry_date": "2026-12-07",
+  "entry_price": 2574.0,
+  "last_date": "2026-12-08",
+  "last_price": 2472.0,
+  "held_days": 2,
+  "stop_level": 2390.0,
+  "unrealized_pct": -3.96,
+  "last_day_tomorrow": false
  },
  {
   "kind": "BREAKOUT",
@@ -2559,7 +2612,7 @@
   "signal_date": "2026-12-04",
   "hold": 10,
   "stop": "ma25",
-  "state": "pending_entry",
+  "state": "open",
   "signal": {
    "ticker": "9401.T",
    "name": "ＴＢＳホールディングス",
@@ -2574,7 +2627,15 @@
    "atr": 158.95,
    "already_holding": false
   },
-  "earnings_date": null
+  "earnings_date": null,
+  "entry_date": "2026-12-07",
+  "entry_price": 6487.0,
+  "last_date": "2026-12-08",
+  "last_price": 6459.0,
+  "held_days": 2,
+  "stop_level": 6270.2,
+  "unrealized_pct": -0.43,
+  "last_day_tomorrow": false
  },
  {
   "kind": "BREAKOUT",
@@ -2583,7 +2644,7 @@
   "signal_date": "2026-12-04",
   "hold": 10,
   "stop": "ma25",
-  "state": "pending_entry",
+  "state": "open",
   "signal": {
    "ticker": "2117.T",
    "name": "ウェルネオシュガー",
@@ -2598,7 +2659,15 @@
    "atr": 50.26,
    "already_holding": false
   },
-  "earnings_date": null
+  "earnings_date": null,
+  "entry_date": "2026-12-07",
+  "entry_price": 2908.0,
+  "last_date": "2026-12-08",
+  "last_price": 2881.0,
+  "held_days": 2,
+  "stop_level": 2801.3,
+  "unrealized_pct": -0.93,
+  "last_day_tomorrow": false
  },
  {
   "kind": "REVISION",
@@ -2607,7 +2676,7 @@
   "signal_date": "2026-12-04",
   "hold": 10,
   "stop": "ma25",
-  "state": "pending_entry",
+  "state": "open",
   "signal": {
    "ticker": "5845.T",
    "name": "全保連",
@@ -2629,6 +2698,14 @@
    },
    "already_holding": false
   },
-  "earnings_date": null
+  "earnings_date": null,
+  "entry_date": "2026-12-07",
+  "entry_price": 1356.0,
+  "last_date": "2026-12-08",
+  "last_price": 1342.0,
+  "held_days": 2,
+  "stop_level": 1235.1,
+  "unrealized_pct": -1.03,
+  "last_day_tomorrow": false
  }
 ]
