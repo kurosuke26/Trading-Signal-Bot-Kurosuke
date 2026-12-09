@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-08T07:50:07.470350+00:00",
+ "generated_at_utc": "2026-12-09T04:47:20.150194+00:00",
  "date": "2026-12-08",
  "regime": {
   "date": "2026-12-08",
@@ -7,7 +7,7 @@
   "index_vs_ma75_pct": -3.77
  },
  "tdnet": {
-  "revision_disclosures": 19,
+  "revision_disclosures": 9,
   "failed_days": 0
  },
  "earnings": {
@@ -119,81 +119,7 @@
    "last_day_tomorrow": true
   }
  ],
- "closed_today": [
-  {
-   "kind": "PULLBACK",
-   "ticker": "8237.T",
-   "name": "松屋",
-   "signal_date": "2026-11-24",
-   "hold": 10,
-   "stop": "ma25",
-   "state": "closed",
-   "signal": {
-    "ticker": "8237.T",
-    "name": "松屋",
-    "close": 2534.0,
-    "ma25": 2587.8,
-    "ma75": 2363.6,
-    "rsi": 48.9,
-    "ret1_pct": 0.4,
-    "ret5_pct": -8.12,
-    "ret120_pct": 79.8,
-    "vol_ratio": 0.78,
-    "atr": 132.59,
-    "already_holding": false
-   },
-   "earnings_date": null,
-   "entry_date": "2026-11-25",
-   "entry_price": 2555.0,
-   "last_date": "2026-12-08",
-   "last_price": 3015.0,
-   "held_days": 10,
-   "stop_level": 2723.0,
-   "unrealized_pct": 9.24,
-   "last_day_tomorrow": false,
-   "exit_date": "2026-12-08",
-   "exit_price": 3015.0,
-   "exit_reason": "保有10営業日目の引け",
-   "return_pct": 17.7,
-   "market_return_pct": 3.35,
-   "excess_pct": 14.35
-  },
-  {
-   "kind": "PULLBACK",
-   "ticker": "7974.T",
-   "name": "任天堂",
-   "signal_date": "2026-12-04",
-   "hold": 10,
-   "stop": "ma25",
-   "state": "closed",
-   "signal": {
-    "ticker": "7974.T",
-    "name": "任天堂",
-    "close": 8641.0,
-    "ma25": 8681.6,
-    "ma75": 8483.0,
-    "rsi": 49.0,
-    "ret1_pct": 1.14,
-    "ret5_pct": -4.35,
-    "ret120_pct": 12.7,
-    "vol_ratio": 1.31,
-    "atr": 329.25,
-    "already_holding": false
-   },
-   "earnings_date": null,
-   "entry_date": "2026-12-07",
-   "entry_price": 8688.0,
-   "last_date": "2026-12-08",
-   "last_price": 8401.0,
-   "exit_date": "2026-12-08",
-   "exit_price": 8598.0,
-   "exit_reason": "終値が25日線割れの基準を下回った→翌営業日の始値",
-   "held_days": 2,
-   "return_pct": -1.34,
-   "market_return_pct": -0.12,
-   "excess_pct": -1.22
-  }
- ],
+ "closed_today": [],
  "open_positions": [
   {
    "kind": "BREAKOUT",
@@ -482,10 +408,10 @@
    "entry_date": "2026-12-07",
    "entry_price": 2908.0,
    "last_date": "2026-12-08",
-   "last_price": 2881.0,
+   "last_price": 2888.0,
    "held_days": 2,
-   "stop_level": 2801.3,
-   "unrealized_pct": -0.93,
+   "stop_level": 2801.6,
+   "unrealized_pct": -0.69,
    "last_day_tomorrow": false
   },
   {

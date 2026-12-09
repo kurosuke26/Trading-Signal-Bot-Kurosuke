@@ -2663,10 +2663,10 @@
   "entry_date": "2026-12-07",
   "entry_price": 2908.0,
   "last_date": "2026-12-08",
-  "last_price": 2881.0,
+  "last_price": 2888.0,
   "held_days": 2,
-  "stop_level": 2801.3,
-  "unrealized_pct": -0.93,
+  "stop_level": 2801.6,
+  "unrealized_pct": -0.69,
   "last_day_tomorrow": false
  },
  {
