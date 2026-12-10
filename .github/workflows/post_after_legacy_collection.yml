@@ -1,0 +1,29 @@
+name: Kurosuke Post After Legacy Collection
+
+# 【2026-12-10追加・一時的】12/10 11:16 JST に手動で起動した収集（run 48455208748）は、投稿まわりを
+# 作り直す前の設定で始まったため、終わっても投稿が自動で始まらない。PCを閉じていても投稿まで進むよう、
+# その収集の完了を受けてシグナル（今すぐ）とスイングの投稿を起動する。
+# 対象は run-name 導入前に始まった収集だけ（表示名が「Kurosuke Data Collection」ちょうどのもの）なので、
+# 以降の収集では何もしない。役目を終えたら削除してよい。
+on:
+  workflow_run:
+    workflows: ["Kurosuke Data Collection"]
+    types: [completed]
+
+permissions:
+  actions: write
+
+jobs:
+  kick:
+    if: github.event.workflow_run.display_title == 'Kurosuke Data Collection'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+    - name: Start posting workflows
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        echo "収集の結果: ${{ github.event.workflow_run.conclusion }}"
+        gh workflow run post_signals.yml -R "$GITHUB_REPOSITORY" --ref main
+        gh workflow run swing_post.yml -R "$GITHUB_REPOSITORY" --ref main
+        echo "シグナル（今すぐ）とスイングの投稿を起動しました"
