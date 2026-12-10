@@ -4,10 +4,9 @@ name: Kurosuke Swing Posting
 # 本番の投稿（post_signals.yml）とは別。収集（collect_data.yml）が終わったら、その直後に投稿する
 # （寄り付き前に届けばよいので、07:45 JST まで待たない）。
 # 収集は本命・予備の2回起動することがあるため、投稿済みの判定日を data/_last_swing_posted_date.txt に残して二重投稿を防ぐ。
+# 【2026-12-10変更】収集の完了（workflow_run）で起動する方式をやめ、夜間の本番収集（collect_data.yml の
+# post_after=true）が終わった時に collect_data.yml から直接起動されるようにした（収集のcron廃止に伴う変更）。
 on:
-  workflow_run:
-    workflows: ["Kurosuke Data Collection"]
-    types: [completed]
   workflow_dispatch:
     inputs:
       force:
@@ -38,15 +37,12 @@ jobs:
   post:
     runs-on: ubuntu-latest
     timeout-minutes: 90
-    if: >-
-      github.event_name == 'workflow_dispatch' ||
-      github.event.workflow_run.event == 'schedule'
     steps:
     - name: Checkout code
-      uses: actions/checkout@v3
+      uses: actions/checkout@v5
 
     - name: Set up Python
-      uses: actions/setup-python@v4
+      uses: actions/setup-python@v6
       with:
         python-version: '3.11'
 

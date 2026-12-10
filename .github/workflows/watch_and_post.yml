@@ -3,22 +3,24 @@ name: Kurosuke Post Watcher
 # 【2026-08-27追加】post_signals.yml（workflow_run方式）は、収集
 # （collect_data.yml、21:00 JST開始）の完了を検知した時点で「もう07:45 JSTを
 # 過ぎているか」を見て、過ぎていればその場で即時投稿する。しかし収集が予定どおり
-# 早く終わった日は、その時点でまだ07:45 JST前のことが多く、post_signals.yml側は
+# 早く終わった日は、その時点でまだ07:20 JST前のことが多く、post_signals.yml側は
 # あえて投稿を見送る（1ジョブでsleepして07:45まで待つと、GitHub Actionsの
 # 「1ジョブ最大6時間」という上限に抵触しかねないため）。
-# 本ワークフローはその「07:45 JST前に収集が終わっていた日」の投稿を拾うための
+# 本ワークフローはその「07:20 JST前に収集が終わっていた日」の投稿を拾うための
 # 見張り役。07:00〜07:50 JSTの間、5分おきに「今日はまだ投稿していないか」
 # 「07:45 JSTを過ぎたか」を確認し、条件が揃った回でpost.pyを実行する。
 # 1回きりの正確な時刻指定（旧方式）だと、GitHub Actions側の事情でその1回が
 # 丸ごと発火しないリスクがあったが、1時間の間に11回チャンスを設けることで、
 # 全回が発火しない確率を実質無視できる水準まで下げる狙い。
+# 【2026-12-10変更】投稿時刻を 07:45 → 07:20 JST に変更。本命の投稿は post_signals.yml が07:20ちょうどに行い、
+# この見張り役は本命が何かの理由で投稿できなかった時の予備（07:20〜07:55 JSTを5分おきに確認）。
 on:
   schedule:
     # 22:00〜22:50 UTC（前日）を5分おき = 07:00〜07:50 JST（当日）。
     # day-of-week 0-5 = UTC日曜〜金曜。この時刻はJST日付が翌日にずれるため、
     # UTC日曜〜金曜＝JST月曜〜土曜の朝に対応する（collect_data.ymlが土曜夜
     # （＝日曜朝投稿用）を対象外にしているのと合わせて、日曜朝は自然に投稿されない）。
-    - cron: '*/5 22 * * 0-5'
+    - cron: '20-55/5 22 * * 0-5'
   workflow_dispatch: {}
 
 permissions:
@@ -39,7 +41,7 @@ jobs:
 
     steps:
     - name: Checkout code
-      uses: actions/checkout@v3
+      uses: actions/checkout@v5
 
     - name: Determine posting eligibility
       id: check
@@ -48,7 +50,7 @@ jobs:
         hour=$(TZ='Asia/Tokyo' date +%-H)
         min=$(TZ='Asia/Tokyo' date +%-M)
         now_minutes=$((hour * 60 + min))
-        target_minutes=$((7 * 60 + 45))
+        target_minutes=$((7 * 60 + 20))
 
         already_posted=false
         if [ -f data/_last_posted_date.txt ]; then
@@ -62,12 +64,12 @@ jobs:
         if [ "$already_posted" = "true" ]; then
           reason="本日（${today_jst} JST）分は投稿済みのためスキップします"
         elif [ "$now_minutes" -lt "$target_minutes" ]; then
-          reason="まだ07:45 JST前（現在${hour}時$(printf '%02d' "$min")分）のためスキップします"
+          reason="まだ07:20 JST前（現在${hour}時$(printf '%02d' "$min")分）のためスキップします"
         elif [ ! -f data/latest_scan.json ]; then
           reason="data/latest_scan.jsonが見つからないためスキップします（収集が完走していない可能性）"
         else
           should_post=true
-          reason="07:45 JSTを過ぎており本日分が未投稿のため投稿します（現在${hour}時$(printf '%02d' "$min")分）"
+          reason="07:20 JSTを過ぎており本日分が未投稿のため投稿します（現在${hour}時$(printf '%02d' "$min")分）"
         fi
 
         echo "should_post=$should_post" >> "$GITHUB_OUTPUT"
@@ -76,7 +78,7 @@ jobs:
 
     - name: Set up Python
       if: steps.check.outputs.should_post == 'true'
-      uses: actions/setup-python@v4
+      uses: actions/setup-python@v6
       with:
         python-version: '3.11'
 
@@ -115,7 +117,12 @@ jobs:
           echo "変更なしのためコミットをスキップします"
         else
           git commit -m "chore: record Discord posting for ${{ steps.check.outputs.today_jst }} (watcher)"
-          git push
+          # 【2026-12-10追加】先行コミットでpushが拒否されたらrebaseして再試行（目印が残らないと二重投稿になるため）
+          for i in 1 2 3 4 5; do
+            git push && exit 0
+            sleep $((i * 5)); git pull -q --rebase origin main
+          done
+          echo "push に5回失敗しました"; exit 1
         fi
 
     - name: Skipped notification

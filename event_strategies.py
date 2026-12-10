@@ -211,8 +211,49 @@ def _save_json(path, data):
 
 
 def _bars(df):
-    return [(d.strftime('%Y-%m-%d'), float(o), float(h), float(l), float(c))
-            for d, o, h, l, c in zip(df.index, df['Open'], df['High'], df['Low'], df['Close'])]
+    # 【2026-12-10追加】Yahoo Financeは値が欠けた足（NaN）を返すことがある。2026-12-02に3939の始値が
+    # NaNの足で決済してしまい、決済価格・損益がNaNになって以降の成績計算（performance）が毎回落ちていた。
+    # 4本値のどれかが欠けた足・0以下の足は使わず、次のまともな足で処理する。
+    out = []
+    for d, o, h, l, c in zip(df.index, df['Open'], df['High'], df['Low'], df['Close']):
+        o, h, l, c = float(o), float(h), float(l), float(c)
+        if o > 0 and h > 0 and l > 0 and c > 0:  # NaNはどの比較もFalseになる
+            out.append((d.strftime('%Y-%m-%d'), o, h, l, c))
+    return out
+
+
+def _is_nan(x):
+    return isinstance(x, float) and x != x
+
+
+def _reopen_nan_closes(log, all_hist):
+    """
+    【2026-12-10追加】欠けた足（NaN）で決済してしまったポジションを、決済前の状態に戻す。
+    戻したポジションは、このあとの update_position で次のまともな足を使って決済し直される。
+    戻り値：戻した件数。
+    """
+    n = 0
+    for p in log:
+        if p.get('state') != 'closed' or not (_is_nan(p.get('exit_price')) or _is_nan(p.get('return_pct'))):
+            continue
+        exit_date = p.get('exit_date')
+        next_open = '翌営業日の始値' in (p.get('exit_reason') or '')
+        for k in ('exit_date', 'exit_price', 'exit_reason', 'return_pct', 'market_return_pct', 'excess_pct'):
+            p.pop(k, None)
+        if next_open:
+            # 決済日の前日までは処理済み（last_processed はそのまま）。翌営業日の始値での決済だけやり直す
+            p['state'] = 'exit_next_open'
+        else:
+            p['state'] = 'open'
+            df = all_hist.get(p['ticker'])
+            prev = [b[0] for b in _bars(df) if b[0] < exit_date] if df is not None and exit_date else []
+            p['last_processed'] = prev[-1] if prev and prev[-1] >= p.get('entry_date', '') else None
+            if p['last_processed'] is None:
+                p['held_days'] = 0
+            elif p.get('series') == CRASH_REBOUND and p.get('held_days'):
+                p['held_days'] -= 1
+        n += 1
+    return n
 
 
 def _level_on_or_before(index_df, date):
@@ -393,6 +434,9 @@ def run(histories, today_utc=None, tdnet_items=None, fetch_missing=True):
         state['index_last'] = {'date': last_date, 'dd20_pct': round(dd * 100, 2)}
 
     # --- 既存ポジションの更新 ---
+    reopened = _reopen_nan_closes(log, all_hist)
+    if reopened:
+        print(f'[event] 欠けた足（NaN）で決済していた{reopened}件を決済前に戻し、次のまともな足で決済し直します')
     for p in log:
         if p['state'] == 'closed':
             continue
@@ -412,7 +456,8 @@ def performance(log):
     out = {}
     for series in (DIVIDEND_HIKE, CRASH_REBOUND):
         ps = [p for p in log if p['series'] == series]
-        closed = [p for p in ps if p['state'] == 'closed']
+        # NaNの損益が混ざっていても成績計算全体が落ちないよう、数値として壊れた決済は集計から除く
+        closed = [p for p in ps if p['state'] == 'closed' and not _is_nan(p.get('return_pct'))]
         rets = [p['return_pct'] for p in closed]
         wins = [r for r in rets if r > 0]
         losses = [r for r in rets if r <= 0]

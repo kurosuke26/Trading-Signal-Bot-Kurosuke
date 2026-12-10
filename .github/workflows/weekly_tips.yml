@@ -22,12 +22,12 @@ jobs:
 
     steps:
     - name: Checkout code
-      uses: actions/checkout@v3
+      uses: actions/checkout@v5
       # data/latest_scan.json・data/trade_log.json は collect_data.yml が
       # 直近にコミットしたものを、そのままcheckoutで取得する。
 
     - name: Set up Python
-      uses: actions/setup-python@v4
+      uses: actions/setup-python@v6
       with:
         python-version: '3.11'
 

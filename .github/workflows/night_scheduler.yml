@@ -1,0 +1,108 @@
+name: Kurosuke Night Scheduler
+
+# 【2026-12-10追加】毎晩の収集（collect_data.yml）を確実に起動するための「起動係」。
+# 背景：GitHub Actions の schedule（cron）は混雑時に大きく遅れたり飛ばされたりする。
+# 2026-12 には収集の cron（00:23／02:47 JST）が毎日7〜10時間遅れ、12/10 は朝11時を過ぎても
+# 起動せず、朝のシグナルが出なかった。PCに頼らずGitHubだけで完結させるため、次の方式にした。
+#   1. この起動係を 15:07〜06:37 JST の間、30分おきに起動する（1回10秒程度。公開リポジトリなので無料）。
+#      どれか1回でも動けば足りるので、cron がかなり遅れても間に合う。
+#   2. 動いた回は「今夜の収集がもう始まっているか／終わっているか」を確かめ、まだなら
+#      18:00 JST まで待ってから collect_data.yml を workflow_dispatch で起動する
+#      （workflow_dispatch は cron と違って遅れずにすぐ始まる）。
+#   3. 収集が終わると collect_data.yml が投稿（post_signals.yml）を起動し、投稿側が 07:20 JST まで待って投稿する。
+on:
+  schedule:
+    # UTC 06:07〜21:37 を30分おき = JST 15:07〜翌06:37。曜日は UTC 日〜金
+    # （= JST の日〜金の夜。日曜夜の収集は月曜朝の投稿用で、従来の月曜未明の収集と同じ扱い）。
+    - cron: '7,37 6-21 * * 0-5'
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  actions: write   # collect_data.yml を起動するため
+
+# 起動係どうしは同時に動かさない（待機中の回がある間、後から来た回は待ってから判定し、何もせず終わる）
+concurrency:
+  group: kurosuke-night-scheduler
+  cancel-in-progress: false
+
+jobs:
+  kick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v5
+      with:
+        ref: main   # 予約時点ではなく今の main を見る（直前に終わった収集の結果を読むため）
+
+    - name: Wait until 18:00 JST and start tonight's collection if needed
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        python3 - <<'PY'
+        import json, os, subprocess, sys, time
+        from datetime import datetime, timedelta, timezone
+
+        JST = timezone(timedelta(hours=9))
+        START_JST = (18, 0)   # これより前は当日の終値がそろっていない可能性があるので起動しない
+        repo = os.environ['GITHUB_REPOSITORY']
+
+        def now():
+            return datetime.now(timezone.utc)
+
+        def tonight_start(t):
+            """t（UTC）が属する「収集の夜」の開始時刻（JST 18:00）をUTCで返す。JST 0〜15時台は前日夜の扱い。"""
+            j = t.astimezone(JST)
+            d = j.date() if j.hour >= 15 else (j - timedelta(days=1)).date()
+            return datetime(d.year, d.month, d.day, *START_JST, tzinfo=JST).astimezone(timezone.utc)
+
+        def scan_started_at():
+            subprocess.run(['git', 'fetch', '-q', 'origin', 'main'], check=False)
+            r = subprocess.run(['git', 'show', 'origin/main:data/latest_scan.json'], capture_output=True, text=True)
+            try:
+                return datetime.fromisoformat(json.loads(r.stdout)['started_at_utc'])
+            except Exception as e:
+                print(f'[scheduler] 最新の収集結果を読めませんでした（{e}）')
+                return None
+
+        def collect_runs_since(t):
+            r = subprocess.run(['gh', 'run', 'list', '-R', repo, '-w', 'collect_data.yml', '-L', '20',
+                                '--json', 'status,conclusion,createdAt,displayTitle'], capture_output=True, text=True)
+            if r.returncode != 0:
+                print(f'[scheduler] 収集の実行一覧を取れませんでした: {r.stderr.strip()}')
+                return None
+            runs = json.loads(r.stdout)
+            return [x for x in runs if datetime.fromisoformat(x['createdAt'].replace('Z', '+00:00')) >= t]
+
+        start = tonight_start(now())
+        print(f'[scheduler] 今夜の収集の開始予定: {start.astimezone(JST):%Y-%m-%d %H:%M} JST')
+
+        wait = (start - now()).total_seconds()
+        if wait > 0:
+            print(f'[scheduler] 開始予定まで{wait/60:.0f}分待ちます')
+            time.sleep(wait)
+
+        started = scan_started_at()
+        if started and started >= start:
+            print(f'[scheduler] 今夜の収集は完了済み（{started.astimezone(JST):%H:%M} JST開始）。何もしません')
+            sys.exit(0)
+
+        runs = collect_runs_since(start - timedelta(minutes=5))
+        if runs is None:
+            sys.exit(1)
+        active = [x for x in runs if x['status'] != 'completed']
+        if active:
+            print(f'[scheduler] 今夜の収集は実行中です（{active[0]["displayTitle"]}）。何もしません')
+            sys.exit(0)
+        if len(runs) >= 3:
+            print(f'[scheduler] 今夜はすでに{len(runs)}回起動して結果が出ていません。これ以上は起動しません（ログを確認してください）')
+            sys.exit(1)
+
+        r = subprocess.run(['gh', 'workflow', 'run', 'collect_data.yml', '-R', repo, '--ref', 'main',
+                            '-f', 'post_after=true'], capture_output=True, text=True)
+        print(r.stdout.strip(), r.stderr.strip())
+        if r.returncode != 0:
+            sys.exit(1)
+        print('[scheduler] 今夜の収集を起動しました（完了後に投稿の準備まで自動で進みます）')
+        PY

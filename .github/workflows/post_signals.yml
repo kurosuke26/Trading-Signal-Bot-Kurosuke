@@ -1,28 +1,28 @@
 name: Kurosuke Discord Posting
 
+# 【2026-12-10変更】朝のシグナルを毎朝 07:20 JST に投稿する。
+# 夜間の本番収集（collect_data.yml、起動係 night_scheduler.yml が18:00 JST以降に起動）が終わると、
+# collect_data.yml がこのワークフローを wait_until_post_time=true で起動する。
+# 収集は夜のうちに終わるので投稿時刻まで最大10時間以上あるが、GitHub Actions の1ジョブは6時間までなので、
+# 「最大5時間半待つ → まだ早ければ自分をもう一度起動して続きを待つ」というリレーで 07:20 JST まで待つ。
+# （workflow_dispatch はcronと違って遅れずにすぐ始まるため、時刻どおりに投稿できる）
+# 見張り役（watch_and_post.yml）は、このリレーが何かの理由で途切れた時の予備。
+#
+# 旧方式（〜2026-12-09）：収集の完了（workflow_run）を受けて07:45 JSTまで待って投稿していたが、
+# 収集自体のcronが毎日7〜10時間遅れ、投稿が昼〜夕方にずれ込んでいた。
 on:
-  # 【2026-08-27変更】固定時刻のcron（旧: 22:55 UTC=07:55 JST）をやめ、
-  # 「Kurosuke Data Collection」ワークフローの完了をトリガーにする方式に変更。
-  # 背景：collect_data.ymlは23:00 JST開始・所要約4時間の想定だが、GitHub
-  # Actionsのscheduleトリガーは「正確な時刻を保証しない」仕様であり、実際に
-  # 2026-08-27朝、収集が約2時間半遅延して開始した回でpost側のscheduleが
-  # 発火せず投稿が飛んだ（収集は完走していたのに、投稿だけが起きなかった）。
-  # collect_data.ymlの完了をworkflow_runで直接受けることで、収集が何時に
-  # 終わろうと「終わった直後に必ず投稿が走る」ようにし、2つの独立した時刻
-  # 予想への依存をなくす。
-  workflow_run:
-    workflows: ["Kurosuke Data Collection"]
-    types: [completed]
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      wait_until_post_time:
+        description: '07:20 JSTまで待ってから投稿する（オフ＝今すぐ投稿）'
+        type: boolean
+        default: false
 
 permissions:
   contents: write  # data/_last_posted_date.txt をリポジトリにコミットするために必要
-                   # （2026-08-27追加：投稿済みマーカーの記録を始めたため）
+  actions: write   # 待ち時間が6時間を超える時に、自分をもう一度起動して待ちを引き継ぐため
 
-# 【2026-08-27追加】見張り役ワークフロー（watch_and_post.yml）と同じグループ名で
-# concurrencyを設定し、両者が同時に走らないようにする（片方が実行中はもう片方は
-# 待機してからdata/_last_posted_date.txtを見るため、ごく短い時間帯に両方が
-# 起動した場合でも二重投稿を防げる）。
+# 見張り役（watch_and_post.yml）と同じグループ。同時に投稿処理が走らないようにする（二重投稿防止）。
 concurrency:
   group: kurosuke-discord-posting
   cancel-in-progress: false
@@ -30,89 +30,80 @@ concurrency:
 jobs:
   post:
     runs-on: ubuntu-latest
-    # 【2026-09-30】07:45 JSTまで最大5時間待つことがあるため（下のeligibility参照）
-    timeout-minutes: 320
-    # collect_data.ymlの自動実行（scheduleトリガー、日〜金曜の夜）が完了した時だけ
-    # 自動投稿の判定対象にする。同ワークフローをworkflow_dispatchで手動・テスト実行
-    # （銘柄数を絞った動作確認など）した場合はここではじいて、テストデータが本番
-    # Discordに誤投稿されるのを防ぐ。post_signals.yml自体をworkflow_dispatchで
-    # 手動実行した場合は、下のeligibility判定で常に投稿される。
-    # collect_data.yml側は収集が時間予算超過や一部エラーで打ち切られても
-    # 「if: always()」でそこまでの結果をコミットする設計なので、conclusionが
-    # success以外（failure/cancelled等）でも投稿自体は止めない（旧・固定時刻cron
-    # 方式でも収集の成否に関わらず投稿していたため、その挙動を踏襲）。
-    if: >-
-      github.event_name == 'workflow_dispatch' ||
-      github.event.workflow_run.event == 'schedule'
+    timeout-minutes: 355   # 1ジョブ6時間の上限内。待機は最大330分
 
     steps:
-    - name: Log upstream collection run
-      if: github.event_name == 'workflow_run'
-      run: |
-        echo "収集ワークフローの結果: ${{ github.event.workflow_run.conclusion }}（トリガー: ${{ github.event.workflow_run.event }}）"
-
     - name: Checkout code
-      uses: actions/checkout@v3
-      # data/latest_scan.json は collect_data.yml がリポジトリにコミットしたものを
-      # そのままcheckoutで取得する。workflow_runイベントでは既定のref/shaが
-      # デフォルトブランチの最新コミット（＝収集がpushした直後のコミット）になる
-      # ため、追加のref指定は不要。
+      uses: actions/checkout@v5
+      with:
+        ref: main
 
-    # 【2026-08-27追加】収集開始を21:00 JSTに前倒ししたことで、収集が早く終わった
-    # 日はworkflow_run発火時点でまだ07:45 JST前になる。GitHub Actionsの1ジョブは
-    # 最大6時間という上限があり、ここでsleepして07:45まで待つと（収集完了が
-    # 01:00台の場合で待機だけで6時間超）その上限に抵触しかねないため、待たずに
-    # スキップし、07:00〜07:50 JSTを5分おきに巡回するwatch_and_post.yml側に
-    # 投稿を委ねる。収集が遅延して07:45 JSTを過ぎてから完了した日は、ここで
-    # 即座に投稿するので待ち時間は発生しない。
-    - name: Determine posting eligibility
+    - name: Determine posting eligibility (wait until 07:20 JST)
       id: check
+      env:
+        WAIT_UNTIL_POST_TIME: ${{ inputs.wait_until_post_time }}
+        GH_TOKEN: ${{ github.token }}
       run: |
-        today_jst=$(TZ='Asia/Tokyo' date +%Y-%m-%d)
-        hour=$(TZ='Asia/Tokyo' date +%-H)
-        min=$(TZ='Asia/Tokyo' date +%-M)
-        now_minutes=$((hour * 60 + min))
-        target_minutes=$((7 * 60 + 45))
-        MAX_WAIT_MINUTES=300
+        python3 - <<'PY' >> "$GITHUB_OUTPUT"
+        import os, subprocess, sys, time
+        from datetime import datetime, timedelta, timezone
 
-        already_posted=false
-        if [ -f data/_last_posted_date.txt ]; then
-          last=$(tr -d '[:space:]' < data/_last_posted_date.txt)
-          if [ "$last" = "$today_jst" ]; then
-            already_posted=true
-          fi
-        fi
+        JST = timezone(timedelta(hours=9))
+        POST_AT = (7, 20)
+        MAX_WAIT_MIN = 330
+        log = lambda m: print(f'[eligibility] {m}', file=sys.stderr)
 
-        should_post=false
-        if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-          should_post=true
-          reason="手動実行のため無条件に投稿します"
-        elif [ "$already_posted" = "true" ]; then
-          reason="本日（${today_jst} JST）分は投稿済みのためスキップします"
-        elif [ "$now_minutes" -ge "$target_minutes" ]; then
-          should_post=true
-          reason="収集完了検知時点で既に07:45 JSTを過ぎている（現在${hour}時$(printf '%02d' "$min")分）ため即時投稿します"
-        elif [ $((target_minutes - now_minutes)) -le "$MAX_WAIT_MINUTES" ]; then
-          # 【2026-09-30変更】見張り役（watch_and_post.yml）の定時実行はGitHub側の混雑で
-          # 間引かれ、9/23〜9/30は毎朝9時前後に1回しか動かなかった（9/30は6:21に収集完了→
-          # 投稿は9:49）。収集完了の検知（workflow_run）は遅れないので、07:45まで5時間以内なら
-          # このジョブのまま待って投稿する。公開リポジトリのためActionsの実行時間は無料。
-          wait=$((target_minutes - now_minutes))
-          echo "[eligibility] 07:45 JSTまで${wait}分待ってから投稿します"
-          sleep $((wait * 60))
-          should_post=true
-          reason="07:45 JSTまで${wait}分待ったので投稿します"
-        else
-          reason="まだ07:45 JSTまで5時間以上ある（現在${hour}時$(printf '%02d' "$min")分）ため見張り役ワークフローに委ねてスキップします"
-        fi
+        now = datetime.now(JST)
+        if os.environ.get('WAIT_UNTIL_POST_TIME') != 'true':
+            log('手動実行のため今すぐ投稿します')
+            print('should_post=true'); print(f'post_date={now:%Y-%m-%d}'); sys.exit(0)
 
-        echo "should_post=$should_post" >> "$GITHUB_OUTPUT"
-        echo "today_jst=$today_jst" >> "$GITHUB_OUTPUT"
-        echo "[eligibility] $reason"
+        # 投稿する朝を決める：15時以降（夜の収集が終わった後）なら翌朝、07:20より前ならその朝、
+        # 07:20〜15:00（収集が遅れて朝を過ぎた）ならその朝の分としてすぐ投稿する。
+        today_post = now.replace(hour=POST_AT[0], minute=POST_AT[1], second=0, microsecond=0)
+        target = today_post + timedelta(days=1) if now.hour >= 15 else today_post
+        post_date = f'{target:%Y-%m-%d}'
+        print(f'post_date={post_date}')
+
+        def already_posted():
+            subprocess.run(['git', 'fetch', '-q', 'origin', 'main'], check=False)
+            r = subprocess.run(['git', 'show', 'origin/main:data/_last_posted_date.txt'], capture_output=True, text=True)
+            return r.stdout.strip() == post_date
+
+        if already_posted():
+            log(f'{post_date} 朝の分は投稿済みのためスキップします')
+            print('should_post=false'); sys.exit(0)
+
+        wait_min = (target - datetime.now(JST)).total_seconds() / 60
+        if wait_min > MAX_WAIT_MIN:
+            log(f'{post_date} 07:20 まで{wait_min:.0f}分あるため、{MAX_WAIT_MIN}分待ってから次の回に待ちを引き継ぎます')
+            time.sleep(MAX_WAIT_MIN * 60)
+            r = subprocess.run(['gh', 'workflow', 'run', 'post_signals.yml', '-R', os.environ['GITHUB_REPOSITORY'],
+                                '--ref', 'main', '-f', 'wait_until_post_time=true'], capture_output=True, text=True)
+            log(f'次の回を起動しました {r.stdout.strip()} {r.stderr.strip()}')
+            if r.returncode != 0:
+                sys.exit(1)
+            print('should_post=false'); sys.exit(0)
+
+        if wait_min > 0:
+            log(f'{post_date} 07:20 まで{wait_min:.0f}分待ってから投稿します')
+            time.sleep(wait_min * 60)
+        else:
+            log(f'07:20 を過ぎているため今すぐ投稿します（{post_date} 朝の分）')
+        if already_posted():  # 待っている間に見張り役が投稿していた場合
+            log(f'{post_date} 朝の分は投稿済みになったためスキップします')
+            print('should_post=false'); sys.exit(0)
+        print('should_post=true')
+        PY
+
+    # 待っている間に main が進んでいる（速報の記録などが15分おきにコミットされる）ので、投稿前に最新にする
+    - name: Update to latest main
+      if: steps.check.outputs.should_post == 'true'
+      run: git pull -q --ff-only origin main
 
     - name: Set up Python
       if: steps.check.outputs.should_post == 'true'
-      uses: actions/setup-python@v4
+      uses: actions/setup-python@v6
       with:
         python-version: '3.11'
 
@@ -139,27 +130,29 @@ jobs:
         DISCORD_WEBHOOK_URL_BACKTEST_PROD: ${{ secrets.DISCORD_WEBHOOK_URL_BACKTEST_PROD }}
       run: python poster.py
 
-    # 【2026-08-27追加】投稿成功後に「本日はもう投稿済み」の目印をコミットする。
-    # これをwatch_and_post.yml側でも参照することで、片方が投稿した後にもう片方が
-    # 同じ日に重ねて投稿してしまう二重投稿を防ぐ。
+    # 投稿成功後に「この朝の分はもう投稿済み」の目印をコミットする（見張り役との二重投稿防止）。
+    # 【2026-12-10変更】pushが先行コミットで拒否されたらrebaseして再試行する（目印が残らないと二重投稿になるため）。
     - name: Record posted date
       if: steps.check.outputs.should_post == 'true'
       run: |
         git config user.name "kurosuke-bot"
         git config user.email "kurosuke-bot@users.noreply.github.com"
         mkdir -p data
-        echo "${{ steps.check.outputs.today_jst }}" > data/_last_posted_date.txt
+        echo "${{ steps.check.outputs.post_date }}" > data/_last_posted_date.txt
         git add data/_last_posted_date.txt
         if git diff --cached --quiet; then
-          echo "変更なしのためコミットをスキップします"
-        else
-          git commit -m "chore: record Discord posting for ${{ steps.check.outputs.today_jst }} (post_signals)"
-          git push
+          echo "変更なしのためコミットをスキップします"; exit 0
         fi
+        git commit -q -m "chore: record Discord posting for ${{ steps.check.outputs.post_date }} (post_signals)"
+        for i in 1 2 3 4 5; do
+          git push -q && { echo "push成功"; exit 0; }
+          sleep $((i * 5)); git pull -q --rebase origin main
+        done
+        echo "push に5回失敗しました"; exit 1
 
     - name: Skipped notification
       if: steps.check.outputs.should_post != 'true'
-      run: echo "ℹ️ 今回は投稿条件を満たさなかったためスキップしました（詳細は上のeligibilityログ参照）"
+      run: echo "ℹ️ 今回は投稿しませんでした（理由は上のeligibilityログ参照）"
 
     - name: Success notification
       if: success() && steps.check.outputs.should_post == 'true'

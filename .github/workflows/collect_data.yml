@@ -1,25 +1,13 @@
 name: Kurosuke Data Collection
 
+run-name: "Kurosuke Data Collection${{ inputs.post_after && ' (夜間の本番)' || (inputs.max_tickers != '' && ' (テスト)' || ' (手動)') }}"
+
 on:
-  schedule:
-    # 【2026-08-27変更】23:00 JST開始→21:00 JST開始に前倒し。収集完了を
-    # post_signals.yml（workflow_run）が検知して投稿する構成に変わったため、
-    # 開始を早めるほど「07:45 JSTまでの安全マージン」が広がり、収集側の
-    # 遅延（ジョブのキューイング待ち等）に強くなる。
-    # 12:00 UTC = 21:00 JST（同日）。日〜金曜の夜（＝月〜土曜朝の投稿用）に実行し、
-    # その日の取引終了後の終値を約4時間（〜翌01:00 JST頃）かけてペースを抑えながら
-    # 収集する。土曜夜（＝日曜朝投稿用）は取引が無く収集の意味が無いためスキップ
-    # （day-of-weekは0=日曜〜5=金曜。UTCでの曜日評価だが、この時刻ならJSTの曜日と
-    # 一致するため実質「日〜金曜の夜」を指定している）。
-    # 【2026-10-08変更】12:00 UTC（毎時0分）は混雑し、9/21以降は開始が4.5〜7.5時間遅れ、
-    # 10/5は実行自体が飛ばされた（投稿が9:16・10:57＝寄り付き後になった）。
-    # 混雑しにくい半端な分に移し、さらに予備の起動を1本追加する。
-    #   本命: 15:23 UTC = 00:23 JST（翌日）… 約3.5時間で04:00 JST頃に完了
-    #   予備: 17:47 UTC = 02:47 JST（翌日）… 本命が既に完了/実行中なら何もしない（guardジョブ）
-    # 曜日はUTC日〜金＝JST月〜土の未明。従来（JST日〜金の21:00）と同じ取引日を対象にする。
-    # 完了後は post_signals.yml が 07:45 JST まで待って投稿する（5時間以内なら待機）。
-    - cron: '23 15 * * 0-5'
-    - cron: '47 17 * * 0-5'
+  # 【2026-12-10変更】schedule（cron）をやめ、起動係（night_scheduler.yml）が workflow_dispatch で起動する方式にした。
+  # cron は 2026-12 に毎日7〜10時間遅れ、12/10は昼まで起動しなかった。
+  # また遅れた「本命」と「予備」の2本が続けて走り、予備側は古いcheckoutを見て収集をやり直し、
+  # 最後のpushで競合して毎日失敗していた（guardが予約時点の古いlatest_scan.jsonを見ていたため）。
+  # 起動係は30分おきに「今夜の収集がもう始まっていないか」を確かめてから1本だけ起動するので、guardは不要になった。
   workflow_dispatch:
     inputs:
       max_tickers:
@@ -30,61 +18,32 @@ on:
         description: '非常停止ライン（分）。超過分の銘柄は打ち切ってスキップします'
         required: false
         default: '230'
+      post_after:
+        description: '収集後にDiscord投稿（シグナルは07:20 JSTまで待って投稿・スイングはすぐ）まで進める'
+        type: boolean
+        default: false
 
 permissions:
   contents: write  # data/latest_scan.json をリポジトリにコミットするために必要
+  actions: write   # 収集後に投稿ワークフロー（post_signals.yml／swing_post.yml）を起動するため
 
-# 本命と予備の起動が重なっても同時に走らせない（後から来た方は先の完了を待ってからguardで判定）
+# 同時に2本走らせない
 concurrency:
   group: kurosuke-collect
   cancel-in-progress: false
 
 jobs:
-  # 【2026-10-08追加】予備の起動用。直近10時間以内に収集済みなら、今回は収集しない。
-  # 手動実行（workflow_dispatch）は常に収集する。
-  guard:
-    runs-on: ubuntu-latest
-    outputs:
-      run: ${{ steps.g.outputs.run }}
-    steps:
-    - name: Checkout code
-      uses: actions/checkout@v3
-    - name: Check whether today's scan already exists
-      id: g
-      run: |
-        if [ "${{ github.event_name }}" != "schedule" ]; then
-          echo "run=true" >> "$GITHUB_OUTPUT"; echo "[guard] 手動実行のため収集します"; exit 0
-        fi
-        python3 - <<'PY' >> "$GITHUB_OUTPUT"
-        import json, sys
-        from datetime import datetime, timezone
-        try:
-            gen = json.load(open('data/latest_scan.json')).get('generated_at_utc')
-            age_h = (datetime.now(timezone.utc) - datetime.fromisoformat(gen)).total_seconds() / 3600
-        except Exception as e:
-            print(f"[guard] 前回の収集時刻を読めませんでした（{e}）。収集します", file=sys.stderr)
-            print("run=true"); sys.exit(0)
-        if age_h < 10:
-            print(f"[guard] {age_h:.1f}時間前に収集済み（本命の起動で完了）。今回はスキップします", file=sys.stderr)
-            print("run=false")
-        else:
-            print(f"[guard] 前回の収集から{age_h:.1f}時間経過。収集します", file=sys.stderr)
-            print("run=true")
-        PY
-
   collect:
-    needs: guard
-    if: needs.guard.outputs.run == 'true'
     runs-on: ubuntu-latest
     # ペーシングにより意図的に時間をかけるため、ジョブのタイムアウトにも余裕を持たせる
     timeout-minutes: 280
 
     steps:
     - name: Checkout code
-      uses: actions/checkout@v3
+      uses: actions/checkout@v5
 
     - name: Set up Python
-      uses: actions/setup-python@v4
+      uses: actions/setup-python@v6
       with:
         python-version: '3.11'
 
@@ -114,6 +73,7 @@ jobs:
         fi
 
     - name: Commit and push snapshot
+      id: commit
       if: always()  # 途中で時間予算超過により打ち切られた場合でも、そこまでの結果は保存する
       run: |
         if [ ! -f data/latest_scan.json ]; then
@@ -173,6 +133,18 @@ jobs:
           done
           echo "[collect] push成功（試行${attempt}回目）"
         fi
+
+    # 【2026-12-10追加】夜間の本番収集では、収集結果をpushしたあとに投稿を起動する。
+    # シグナル（post_signals.yml）は07:20 JSTまで待って投稿し、スイング（swing_post.yml）はすぐ投稿する。
+    # 収集が途中で打ち切られた場合も、それまでの結果で投稿する（従来どおり）。
+    - name: Start posting workflows
+      if: always() && inputs.post_after && steps.commit.outcome == 'success' && hashFiles('data/latest_scan.json') != ''
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        gh workflow run post_signals.yml --ref main -f wait_until_post_time=true
+        gh workflow run swing_post.yml --ref main
+        echo "[collect] 投稿ワークフローを起動しました（シグナルは07:20 JSTに投稿）"
 
     - name: Success notification
       if: success()
