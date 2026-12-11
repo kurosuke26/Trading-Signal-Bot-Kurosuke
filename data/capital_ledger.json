@@ -17,9 +17,9 @@
       "invested": 483913.0,
       "shares": 117.0285,
       "last_price_date": "2026-12-10",
-      "last_price": 4320.0,
-      "unrealized": 21650.0,
-      "unrealized_pct": 4.47,
+      "last_price": 4350.0,
+      "unrealized": 25161.0,
+      "unrealized_pct": 5.2,
       "caution": false
     },
     "1870.T|LONG|2026-10-23": {
@@ -31,9 +31,9 @@
       "invested": 483913.0,
       "shares": 230.6543,
       "last_price_date": "2026-12-10",
-      "last_price": 2215.0,
-      "unrealized": 26987.0,
-      "unrealized_pct": 5.58,
+      "last_price": 2223.0,
+      "unrealized": 28832.0,
+      "unrealized_pct": 5.96,
       "caution": false
     },
     "5480.T|LONG|2026-11-05": {
@@ -45,9 +45,9 @@
       "invested": 477141.0,
       "shares": 87.3885,
       "last_price_date": "2026-12-10",
-      "last_price": 5190.0,
-      "unrealized": -23595.0,
-      "unrealized_pct": -4.95,
+      "last_price": 5220.0,
+      "unrealized": -20973.0,
+      "unrealized_pct": -4.4,
       "caution": false
     },
     "8877.T|LONG|2026-11-05": {
@@ -73,9 +73,9 @@
       "invested": 476504.0,
       "shares": 446.1651,
       "last_price_date": "2026-12-10",
-      "last_price": 1070.0,
-      "unrealized": 892.0,
-      "unrealized_pct": 0.19,
+      "last_price": 1060.0,
+      "unrealized": -3569.0,
+      "unrealized_pct": -0.75,
       "caution": false
     },
     "4635.T|LONG|2026-11-27": {
@@ -87,9 +87,9 @@
       "invested": 471598.0,
       "shares": 187.8875,
       "last_price_date": "2026-12-10",
-      "last_price": 2619.0,
-      "unrealized": 20480.0,
-      "unrealized_pct": 4.34,
+      "last_price": 2615.0,
+      "unrealized": 19728.0,
+      "unrealized_pct": 4.18,
       "caution": false
     },
     "256A.T|LONG|2026-11-30": {
@@ -101,9 +101,9 @@
       "invested": 471598.0,
       "shares": 192.0968,
       "last_price_date": "2026-12-10",
-      "last_price": 2613.0,
-      "unrealized": 30351.0,
-      "unrealized_pct": 6.44,
+      "last_price": 2606.0,
+      "unrealized": 29007.0,
+      "unrealized_pct": 6.15,
       "caution": false
     }
   },
@@ -352,6 +352,6 @@
     "3636.T|LONG|2026-12-07",
     "7670.T|LONG|2026-12-09"
   ],
-  "last_synced_at": "2026-12-10",
+  "last_synced_at": "2026-12-11",
   "period_year": 2026
 }
