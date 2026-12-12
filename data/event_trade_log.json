@@ -266,10 +266,10 @@
   "entry_date": "2026-10-05",
   "entry_price": 2980.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 3206.07,
-  "last_price": 3395.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 3365.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -431,10 +431,10 @@
   "entry_date": "2026-10-09",
   "entry_price": 3886.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 4673.6,
-  "last_price": 5099.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 4960.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -517,14 +517,14 @@
   "disclosure_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261009548386.pdf",
   "atr_at_signal": 34.3486,
   "market_level_at_signal": 1.1000347366014631,
-  "state": "open",
+  "state": "exit_next_open",
   "entry_date": "2026-10-13",
   "entry_price": 2335.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 2543.9,
-  "last_price": 2578.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 2514.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -731,10 +731,10 @@
   "entry_date": "2026-10-28",
   "entry_price": 5909.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 6356.53,
-  "last_price": 6879.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 6662.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -797,10 +797,10 @@
   "entry_date": "2026-10-28",
   "entry_price": 3436.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 3466.06,
-  "last_price": 3679.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 3578.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -863,10 +863,10 @@
   "entry_date": "2026-10-29",
   "entry_price": 2445.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 2389.63,
-  "last_price": 2539.5,
-  "last_price_date": "2026-12-10"
+  "last_price": 2493.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -929,10 +929,10 @@
   "entry_date": "2026-10-30",
   "entry_price": 2939.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 3201.95,
-  "last_price": 3370.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 3344.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -1019,10 +1019,10 @@
   "entry_date": "2026-10-30",
   "entry_price": 477.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 455.03,
-  "last_price": 468.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 460.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -1061,10 +1061,10 @@
   "entry_date": "2026-10-30",
   "entry_price": 3650.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 3572.28,
-  "last_price": 3870.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 3785.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -1079,10 +1079,10 @@
   "entry_date": "2026-11-02",
   "entry_price": 3900.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 3881.62,
-  "last_price": 4065.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 3970.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -1145,10 +1145,10 @@
   "entry_date": "2026-11-02",
   "entry_price": 1499.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 1392.52,
-  "last_price": 1492.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 1466.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -1187,10 +1187,10 @@
   "entry_date": "2026-11-02",
   "entry_price": 1975.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
-  "stop": 1656.93,
-  "last_price": 2012.0,
-  "last_price_date": "2026-12-10"
+  "last_processed": "2026-12-11",
+  "stop": 1665.29,
+  "last_price": 2016.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -1205,10 +1205,10 @@
   "entry_date": "2026-11-02",
   "entry_price": 3000.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 3050.2,
-  "last_price": 3285.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 3265.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -1247,10 +1247,10 @@
   "entry_date": "2026-11-02",
   "entry_price": 2960.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 3025.06,
-  "last_price": 3210.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 3185.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -1289,10 +1289,10 @@
   "entry_date": "2026-11-02",
   "entry_price": 3748.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 3820.41,
-  "last_price": 3995.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 4026.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -1355,10 +1355,10 @@
   "entry_date": "2026-11-02",
   "entry_price": 3010.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 2879.35,
-  "last_price": 3030.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 2975.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -1373,10 +1373,10 @@
   "entry_date": "2026-11-02",
   "entry_price": 2325.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 2356.07,
-  "last_price": 2569.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 2512.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -1463,10 +1463,10 @@
   "entry_date": "2026-11-04",
   "entry_price": 1999.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 1909.07,
-  "last_price": 1986.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 1912.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -1529,10 +1529,10 @@
   "entry_date": "2026-11-05",
   "entry_price": 4397.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 4364.88,
-  "last_price": 4727.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 4591.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -1571,10 +1571,10 @@
   "entry_date": "2026-11-05",
   "entry_price": 2071.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 2004.07,
-  "last_price": 2118.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 2099.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -1685,10 +1685,10 @@
   "entry_date": "2026-11-06",
   "entry_price": 1761.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 1736.74,
-  "last_price": 1804.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 1788.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -1727,10 +1727,10 @@
   "entry_date": "2026-11-06",
   "entry_price": 2160.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 2273.45,
-  "last_price": 2598.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 2520.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -1769,10 +1769,10 @@
   "entry_date": "2026-11-06",
   "entry_price": 22220.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 22786.28,
-  "last_price": 24015.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 23295.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -1787,10 +1787,10 @@
   "entry_date": "2026-11-06",
   "entry_price": 1185.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 1244.97,
-  "last_price": 1338.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 1289.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -1805,10 +1805,10 @@
   "entry_date": "2026-11-09",
   "entry_price": 1915.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 1804.22,
-  "last_price": 2066.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 1957.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -1871,10 +1871,10 @@
   "entry_date": "2026-11-09",
   "entry_price": 1733.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 1687.87,
-  "last_price": 1782.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 1723.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -1913,10 +1913,10 @@
   "entry_date": "2026-11-09",
   "entry_price": 6880.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 5778.56,
-  "last_price": 7390.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 7020.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -1979,10 +1979,10 @@
   "entry_date": "2026-11-09",
   "entry_price": 1351.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 1356.94,
-  "last_price": 1399.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 1384.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -1997,10 +1997,10 @@
   "entry_date": "2026-11-09",
   "entry_price": 3248.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 3178.12,
-  "last_price": 3324.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 3281.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -2015,10 +2015,10 @@
   "entry_date": "2026-11-10",
   "entry_price": 2145.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 2034.08,
-  "last_price": 2230.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 2218.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -2033,10 +2033,10 @@
   "entry_date": "2026-11-10",
   "entry_price": 2515.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 2585.04,
-  "last_price": 2853.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 2856.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -2075,10 +2075,10 @@
   "entry_date": "2026-11-10",
   "entry_price": 1691.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 1564.25,
-  "last_price": 1623.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 1571.5,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -2141,10 +2141,10 @@
   "entry_date": "2026-11-10",
   "entry_price": 3620.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 3173.75,
-  "last_price": 3730.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 3675.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -2159,10 +2159,10 @@
   "entry_date": "2026-11-10",
   "entry_price": 4330.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 4122.72,
-  "last_price": 4455.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 4320.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -2249,10 +2249,10 @@
   "entry_date": "2026-11-11",
   "entry_price": 1293.5,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 1378.38,
-  "last_price": 1491.5,
-  "last_price_date": "2026-12-10"
+  "last_price": 1458.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -2287,14 +2287,14 @@
   "disclosure_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261110570768.pdf",
   "atr_at_signal": 79.677,
   "market_level_at_signal": 1.0249333266264526,
-  "state": "open",
+  "state": "exit_next_open",
   "entry_date": "2026-11-11",
   "entry_price": 2182.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 2006.42,
-  "last_price": 2033.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 1951.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -2309,10 +2309,10 @@
   "entry_date": "2026-11-11",
   "entry_price": 3240.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 3288.9,
-  "last_price": 3520.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 3445.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -2327,10 +2327,10 @@
   "entry_date": "2026-11-11",
   "entry_price": 2895.5,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 2422.24,
-  "last_price": 2756.5,
-  "last_price_date": "2026-12-10"
+  "last_price": 2585.5,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -2341,14 +2341,14 @@
   "disclosure_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261106568212.pdf",
   "atr_at_signal": 127.3872,
   "market_level_at_signal": 1.0249333266264526,
-  "state": "open",
+  "state": "exit_next_open",
   "entry_date": "2026-11-11",
   "entry_price": 3206.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 2892.17,
-  "last_price": 2915.5,
-  "last_price_date": "2026-12-10"
+  "last_price": 2810.5,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -2387,10 +2387,10 @@
   "entry_date": "2026-11-11",
   "entry_price": 1482.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 1472.26,
-  "last_price": 1614.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 1566.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -2405,10 +2405,10 @@
   "entry_date": "2026-11-11",
   "entry_price": 5401.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 5066.26,
-  "last_price": 5645.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 5449.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -2471,10 +2471,10 @@
   "entry_date": "2026-11-11",
   "entry_price": 3644.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 3282.52,
-  "last_price": 3577.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 3537.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -2489,10 +2489,10 @@
   "entry_date": "2026-11-11",
   "entry_price": 3285.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 2901.76,
-  "last_price": 3525.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 3335.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -2507,10 +2507,10 @@
   "entry_date": "2026-11-11",
   "entry_price": 1740.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 1636.66,
-  "last_price": 1809.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 1759.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -2525,10 +2525,10 @@
   "entry_date": "2026-11-11",
   "entry_price": 1350.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 1375.16,
-  "last_price": 1494.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 1471.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -2611,14 +2611,14 @@
   "disclosure_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261110572324.pdf",
   "atr_at_signal": 61.0494,
   "market_level_at_signal": 1.0509079096310294,
-  "state": "open",
+  "state": "exit_next_open",
   "entry_date": "2026-11-12",
   "entry_price": 1528.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 1354.97,
-  "last_price": 1373.5,
-  "last_price_date": "2026-12-10"
+  "last_price": 1301.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -2633,10 +2633,10 @@
   "entry_date": "2026-11-12",
   "entry_price": 3105.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 3096.43,
-  "last_price": 3600.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 3545.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -2651,10 +2651,10 @@
   "entry_date": "2026-11-12",
   "entry_price": 518.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 514.75,
-  "last_price": 558.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 559.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -2669,10 +2669,10 @@
   "entry_date": "2026-11-12",
   "entry_price": 2126.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
-  "stop": 2108.03,
-  "last_price": 2211.0,
-  "last_price_date": "2026-12-10"
+  "last_processed": "2026-12-11",
+  "stop": 2117.1,
+  "last_price": 2217.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -2687,10 +2687,10 @@
   "entry_date": "2026-11-12",
   "entry_price": 2031.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 1947.18,
-  "last_price": 2027.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 2025.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -2729,10 +2729,10 @@
   "entry_date": "2026-11-12",
   "entry_price": 1626.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 1527.93,
-  "last_price": 1667.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 1642.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -2747,10 +2747,10 @@
   "entry_date": "2026-11-12",
   "entry_price": 708.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 670.73,
   "last_price": 680.0,
-  "last_price_date": "2026-12-10"
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -2837,10 +2837,10 @@
   "entry_date": "2026-11-12",
   "entry_price": 2493.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 2288.45,
-  "last_price": 2458.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 2350.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -2855,10 +2855,10 @@
   "entry_date": "2026-11-13",
   "entry_price": 863.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 755.55,
-  "last_price": 886.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 860.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -2869,14 +2869,14 @@
   "disclosure_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261110571944.pdf",
   "atr_at_signal": 85.1395,
   "market_level_at_signal": 1.0564627793663217,
-  "state": "open",
+  "state": "exit_next_open",
   "entry_date": "2026-11-13",
   "entry_price": 2160.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 1904.58,
-  "last_price": 1932.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 1860.5,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -2891,10 +2891,10 @@
   "entry_date": "2026-11-13",
   "entry_price": 2013.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 1667.89,
-  "last_price": 1857.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 1801.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -2909,10 +2909,10 @@
   "entry_date": "2026-11-13",
   "entry_price": 2092.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 1735.46,
-  "last_price": 1839.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 1755.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -2995,14 +2995,14 @@
   "disclosure_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261111574073.pdf",
   "atr_at_signal": 43.5608,
   "market_level_at_signal": 1.0564627793663217,
-  "state": "open",
+  "state": "exit_next_open",
   "entry_date": "2026-11-13",
   "entry_price": 715.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 701.45,
-  "last_price": 753.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 683.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3137,10 +3137,10 @@
   "entry_date": "2026-11-13",
   "entry_price": 2505.5,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 2395.97,
-  "last_price": 2528.5,
-  "last_price_date": "2026-12-10"
+  "last_price": 2496.5,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3151,14 +3151,14 @@
   "disclosure_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261106568010.pdf",
   "atr_at_signal": 252.7412,
   "market_level_at_signal": 1.0564627793663217,
-  "state": "open",
+  "state": "exit_next_open",
   "entry_date": "2026-11-13",
   "entry_price": 6420.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 5661.78,
-  "last_price": 5770.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 5370.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3197,10 +3197,10 @@
   "entry_date": "2026-11-13",
   "entry_price": 3570.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 3588.4,
-  "last_price": 3840.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 3785.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3215,10 +3215,10 @@
   "entry_date": "2026-11-16",
   "entry_price": 852.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 717.83,
-  "last_price": 797.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 752.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3229,14 +3229,14 @@
   "disclosure_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261113577674.pdf",
   "atr_at_signal": 296.8366,
   "market_level_at_signal": 1.0569051255724196,
-  "state": "open",
+  "state": "exit_next_open",
   "entry_date": "2026-11-16",
   "entry_price": 7080.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 6189.49,
-  "last_price": 6350.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 6070.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3247,14 +3247,14 @@
   "disclosure_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261112575139.pdf",
   "atr_at_signal": 95.8847,
   "market_level_at_signal": 1.0569051255724196,
-  "state": "open",
+  "state": "exit_next_open",
   "entry_date": "2026-11-16",
   "entry_price": 2310.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 2022.35,
-  "last_price": 2092.5,
-  "last_price_date": "2026-12-10"
+  "last_price": 2001.5,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3269,10 +3269,10 @@
   "entry_date": "2026-11-16",
   "entry_price": 2276.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 1935.41,
-  "last_price": 2115.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 2017.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3287,10 +3287,10 @@
   "entry_date": "2026-11-16",
   "entry_price": 2529.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 2335.1,
-  "last_price": 2672.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 2581.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3301,14 +3301,14 @@
   "disclosure_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261112576860.pdf",
   "atr_at_signal": 42.1957,
   "market_level_at_signal": 1.0569051255724196,
-  "state": "open",
+  "state": "exit_next_open",
   "entry_date": "2026-11-16",
   "entry_price": 869.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 742.41,
-  "last_price": 768.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 740.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3323,10 +3323,10 @@
   "entry_date": "2026-11-16",
   "entry_price": 2052.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 1913.72,
-  "last_price": 1952.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 1914.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3361,14 +3361,14 @@
   "disclosure_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261112576596.pdf",
   "atr_at_signal": 281.7535,
   "market_level_at_signal": 1.0569051255724196,
-  "state": "open",
+  "state": "exit_next_open",
   "entry_date": "2026-11-16",
   "entry_price": 6120.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 5274.74,
-  "last_price": 5530.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 5240.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3383,10 +3383,10 @@
   "entry_date": "2026-11-16",
   "entry_price": 1800.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 1563.08,
-  "last_price": 1913.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 1834.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3425,10 +3425,10 @@
   "entry_date": "2026-11-16",
   "entry_price": 1999.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 1859.08,
-  "last_price": 1979.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 1946.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3467,10 +3467,10 @@
   "entry_date": "2026-11-16",
   "entry_price": 4161.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 3729.08,
-  "last_price": 3949.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 3804.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3485,10 +3485,10 @@
   "entry_date": "2026-11-16",
   "entry_price": 1796.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 1316.64,
-  "last_price": 1642.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 1559.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3503,10 +3503,10 @@
   "entry_date": "2026-11-16",
   "entry_price": 977.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 956.62,
-  "last_price": 1003.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 991.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3545,10 +3545,10 @@
   "entry_date": "2026-11-16",
   "entry_price": 239.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 225.29,
-  "last_price": 250.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 239.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3563,10 +3563,10 @@
   "entry_date": "2026-11-16",
   "entry_price": 4595.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 3691.15,
-  "last_price": 4515.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 4485.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3605,10 +3605,10 @@
   "entry_date": "2026-11-16",
   "entry_price": 912.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 706.52,
-  "last_price": 869.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 844.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3647,10 +3647,10 @@
   "entry_date": "2026-11-16",
   "entry_price": 8360.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 7189.42,
-  "last_price": 8360.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 7840.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3689,10 +3689,10 @@
   "entry_date": "2026-11-16",
   "entry_price": 3585.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 3206.42,
-  "last_price": 3425.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 3350.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3731,10 +3731,10 @@
   "entry_date": "2026-11-16",
   "entry_price": 985.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 981.42,
-  "last_price": 1020.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 1012.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3749,10 +3749,10 @@
   "entry_date": "2026-11-17",
   "entry_price": 4048.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 3827.12,
-  "last_price": 4141.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 4103.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3767,10 +3767,10 @@
   "entry_date": "2026-11-17",
   "entry_price": 6529.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 5340.97,
-  "last_price": 6796.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 6422.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3785,10 +3785,10 @@
   "entry_date": "2026-11-17",
   "entry_price": 3525.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 3337.79,
-  "last_price": 3575.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 3570.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3803,10 +3803,10 @@
   "entry_date": "2026-11-20",
   "entry_price": 1769.11,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 1707.44,
-  "last_price": 1777.0,
-  "last_price_date": "2026-12-10",
+  "last_price": 1754.0,
+  "last_price_date": "2026-12-11",
   "adjustments": [
    0.978489
   ]
@@ -3824,10 +3824,10 @@
   "entry_date": "2026-11-25",
   "entry_price": 861.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 814.68,
-  "last_price": 864.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 846.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3842,10 +3842,10 @@
   "entry_date": "2026-12-01",
   "entry_price": 2655.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 2557.1,
-  "last_price": 2742.5,
-  "last_price_date": "2026-12-10"
+  "last_price": 2665.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3860,10 +3860,10 @@
   "entry_date": "2026-12-02",
   "entry_price": 2112.5,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 1804.41,
-  "last_price": 2013.5,
-  "last_price_date": "2026-12-10"
+  "last_price": 1926.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3878,10 +3878,10 @@
   "entry_date": "2026-12-02",
   "entry_price": 3995.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 3598.86,
-  "last_price": 4100.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 3650.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3896,10 +3896,10 @@
   "entry_date": "2026-12-07",
   "entry_price": 2150.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 1942.52,
-  "last_price": 2151.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 2068.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3914,10 +3914,10 @@
   "entry_date": "2026-12-07",
   "entry_price": 5800.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 5662.33,
-  "last_price": 5820.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 5770.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3932,10 +3932,10 @@
   "entry_date": "2026-12-07",
   "entry_price": 2248.5,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 2119.04,
-  "last_price": 2237.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 2157.5,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3950,10 +3950,10 @@
   "entry_date": "2026-12-08",
   "entry_price": 2231.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 2069.68,
-  "last_price": 2245.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 2205.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3968,10 +3968,10 @@
   "entry_date": "2026-12-09",
   "entry_price": 6860.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 5973.84,
-  "last_price": 7070.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 6880.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -3986,10 +3986,10 @@
   "entry_date": "2026-12-10",
   "entry_price": 4245.0,
   "held_days": 0,
-  "last_processed": "2026-12-10",
+  "last_processed": "2026-12-11",
   "stop": 3801.25,
-  "last_price": 4344.0,
-  "last_price_date": "2026-12-10"
+  "last_price": 4083.0,
+  "last_price_date": "2026-12-11"
  },
  {
   "series": "DIVIDEND_HIKE",
@@ -4000,6 +4000,24 @@
   "disclosure_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261210594328.pdf",
   "atr_at_signal": 10.6655,
   "market_level_at_signal": 1.0001282369663365,
+  "state": "open",
+  "entry_date": "2026-12-11",
+  "entry_price": 491.0,
+  "held_days": 0,
+  "last_processed": "2026-12-11",
+  "stop": 459.0,
+  "last_price": 485.0,
+  "last_price_date": "2026-12-11"
+ },
+ {
+  "series": "DIVIDEND_HIKE",
+  "ticker": "6309.T",
+  "name": "巴工業",
+  "signal_date": "2026-12-11",
+  "reason": "剰余金の配当（増配）に関するお知らせ",
+  "disclosure_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261211595117.pdf",
+  "atr_at_signal": 30.7602,
+  "market_level_at_signal": 0.978211514242844,
   "state": "pending_entry"
  }
 ]
