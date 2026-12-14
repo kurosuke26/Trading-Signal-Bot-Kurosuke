@@ -1,13 +1,13 @@
 {
- "generated_at_utc": "2026-12-12T02:42:32.033986+00:00",
+ "generated_at_utc": "2026-12-14T00:36:55.699968+00:00",
  "date": "2026-12-11",
  "regime": {
   "date": "2026-12-11",
   "ok": false,
-  "index_vs_ma75_pct": -5.1
+  "index_vs_ma75_pct": -5.11
  },
  "tdnet": {
-  "revision_disclosures": 29,
+  "revision_disclosures": 19,
   "failed_days": 0
  },
  "earnings": {
@@ -51,7 +51,7 @@
      "vol_ratio": 2.51,
      "atr": 30.46,
      "rank": 2.5124712962229787,
-     "already_holding": false
+     "already_holding": true
     },
     {
      "ticker": "2910.T",
@@ -209,80 +209,7 @@
   }
  ],
  "exits_tomorrow_close": [],
- "closed_today": [
-  {
-   "kind": "PULLBACK",
-   "ticker": "7550.T",
-   "name": "ゼンショーホールディングス",
-   "signal_date": "2026-12-09",
-   "hold": 10,
-   "stop": "ma25",
-   "state": "closed",
-   "signal": {
-    "ticker": "7550.T",
-    "name": "ゼンショーホールディングス",
-    "close": 12940.0,
-    "ma25": 13194.8,
-    "ma75": 12067.0,
-    "rsi": 48.9,
-    "ret1_pct": 1.45,
-    "ret5_pct": -4.04,
-    "ret120_pct": 63.9,
-    "vol_ratio": 2.84,
-    "atr": 448.6,
-    "already_holding": false
-   },
-   "earnings_date": null,
-   "entry_date": "2026-12-10",
-   "entry_price": 12975.0,
-   "last_date": "2026-12-11",
-   "last_price": 12370.0,
-   "held_days": 2,
-   "unrealized_pct": 0.35,
-   "exit_date": "2026-12-11",
-   "exit_price": 12840.0,
-   "exit_reason": "終値が25日線割れの基準を下回った→翌営業日の始値",
-   "return_pct": -1.34,
-   "market_return_pct": -1.45,
-   "excess_pct": 0.11
-  },
-  {
-   "kind": "PULLBACK",
-   "ticker": "7581.T",
-   "name": "サイゼリヤ",
-   "signal_date": "2026-12-09",
-   "hold": 10,
-   "stop": "ma25",
-   "state": "closed",
-   "signal": {
-    "ticker": "7581.T",
-    "name": "サイゼリヤ",
-    "close": 8430.0,
-    "ma25": 8686.8,
-    "ma75": 7613.0,
-    "rsi": 49.1,
-    "ret1_pct": 0.84,
-    "ret5_pct": -5.28,
-    "ret120_pct": 58.6,
-    "vol_ratio": 0.91,
-    "atr": 323.75,
-    "already_holding": false
-   },
-   "earnings_date": null,
-   "entry_date": "2026-12-10",
-   "entry_price": 8400.0,
-   "last_date": "2026-12-11",
-   "last_price": 8090.0,
-   "held_days": 2,
-   "unrealized_pct": 1.67,
-   "exit_date": "2026-12-11",
-   "exit_price": 8440.0,
-   "exit_reason": "終値が25日線割れの基準を下回った→翌営業日の始値",
-   "return_pct": 0.18,
-   "market_return_pct": -1.45,
-   "excess_pct": 1.63
-  }
- ],
+ "closed_today": [],
  "open_positions": [
   {
    "kind": "PULLBACK",
