@@ -2473,7 +2473,7 @@
   "signal_date": "2026-12-01",
   "hold": 10,
   "stop": "ma25",
-  "state": "open",
+  "state": "closed",
   "signal": {
    "ticker": "4694.T",
    "name": "ビー・エム・エル",
@@ -2491,12 +2491,18 @@
   "earnings_date": null,
   "entry_date": "2026-12-02",
   "entry_price": 3820.0,
-  "last_date": "2026-12-14",
-  "last_price": 4045.0,
-  "held_days": 9,
+  "last_date": "2026-12-15",
+  "last_price": 4010.0,
+  "held_days": 10,
   "stop_level": 3936.2,
   "unrealized_pct": 5.89,
-  "last_day_tomorrow": true
+  "last_day_tomorrow": true,
+  "exit_date": "2026-12-15",
+  "exit_price": 4010.0,
+  "exit_reason": "保有10営業日目の引け",
+  "return_pct": 4.67,
+  "market_return_pct": 0.59,
+  "excess_pct": 4.08
  },
  {
   "kind": "PULLBACK",
@@ -2558,11 +2564,11 @@
   "earnings_date": null,
   "entry_date": "2026-12-07",
   "entry_price": 1356.0,
-  "last_date": "2026-12-14",
-  "last_price": 1303.0,
-  "held_days": 6,
-  "stop_level": 1260.4,
-  "unrealized_pct": -3.91,
+  "last_date": "2026-12-15",
+  "last_price": 1339.0,
+  "held_days": 7,
+  "stop_level": 1266.4,
+  "unrealized_pct": -1.25,
   "last_day_tomorrow": false
  },
  {
@@ -2590,11 +2596,11 @@
   "earnings_date": null,
   "entry_date": "2026-12-07",
   "entry_price": 2656.0,
-  "last_date": "2026-12-14",
-  "last_price": 2719.0,
-  "held_days": 6,
-  "stop_level": 2540.8,
-  "unrealized_pct": 2.37,
+  "last_date": "2026-12-15",
+  "last_price": 2747.0,
+  "held_days": 7,
+  "stop_level": 2554.2,
+  "unrealized_pct": 3.43,
   "last_day_tomorrow": false
  },
  {
@@ -2622,11 +2628,11 @@
   "earnings_date": null,
   "entry_date": "2026-12-07",
   "entry_price": 2574.0,
-  "last_date": "2026-12-14",
-  "last_price": 2485.0,
-  "held_days": 6,
-  "stop_level": 2402.6,
-  "unrealized_pct": -3.46,
+  "last_date": "2026-12-15",
+  "last_price": 2580.0,
+  "held_days": 7,
+  "stop_level": 2412.8,
+  "unrealized_pct": 0.23,
   "last_day_tomorrow": false
  },
  {
@@ -2654,11 +2660,11 @@
   "earnings_date": null,
   "entry_date": "2026-12-07",
   "entry_price": 6487.0,
-  "last_date": "2026-12-14",
-  "last_price": 6479.0,
-  "held_days": 6,
-  "stop_level": 6327.2,
-  "unrealized_pct": -0.12,
+  "last_date": "2026-12-15",
+  "last_price": 6505.0,
+  "held_days": 7,
+  "stop_level": 6343.0,
+  "unrealized_pct": 0.28,
   "last_day_tomorrow": false
  },
  {
@@ -2686,11 +2692,11 @@
   "earnings_date": null,
   "entry_date": "2026-12-07",
   "entry_price": 2908.0,
-  "last_date": "2026-12-14",
-  "last_price": 2937.0,
-  "held_days": 6,
-  "stop_level": 2829.8,
-  "unrealized_pct": 1.0,
+  "last_date": "2026-12-15",
+  "last_price": 2938.0,
+  "held_days": 7,
+  "stop_level": 2836.6,
+  "unrealized_pct": 1.03,
   "last_day_tomorrow": false
  },
  {
@@ -2725,11 +2731,11 @@
   "earnings_date": null,
   "entry_date": "2026-12-07",
   "entry_price": 1356.0,
-  "last_date": "2026-12-14",
-  "last_price": 1303.0,
-  "held_days": 6,
-  "stop_level": 1260.4,
-  "unrealized_pct": -3.91,
+  "last_date": "2026-12-15",
+  "last_price": 1339.0,
+  "held_days": 7,
+  "stop_level": 1266.4,
+  "unrealized_pct": -1.25,
   "last_day_tomorrow": false
  },
  {
@@ -2905,11 +2911,11 @@
   "earnings_date": null,
   "entry_date": "2026-12-10",
   "entry_price": 12020.0,
-  "last_date": "2026-12-14",
-  "last_price": 11760.0,
-  "held_days": 3,
-  "stop_level": 11074.4,
-  "unrealized_pct": -2.16,
+  "last_date": "2026-12-15",
+  "last_price": 11650.0,
+  "held_days": 4,
+  "stop_level": 11115.0,
+  "unrealized_pct": -3.08,
   "last_day_tomorrow": false
  },
  {
@@ -2937,10 +2943,10 @@
   "earnings_date": null,
   "entry_date": "2026-12-10",
   "entry_price": 668.0,
-  "last_date": "2026-12-14",
+  "last_date": "2026-12-15",
   "last_price": 678.0,
-  "held_days": 3,
-  "stop_level": 603.3,
+  "held_days": 4,
+  "stop_level": 608.0,
   "unrealized_pct": 1.5,
   "last_day_tomorrow": false
  },
@@ -2969,11 +2975,11 @@
   "earnings_date": null,
   "entry_date": "2026-12-10",
   "entry_price": 565.0,
-  "last_date": "2026-12-14",
-  "last_price": 575.0,
-  "held_days": 3,
-  "stop_level": 509.1,
-  "unrealized_pct": 1.77,
+  "last_date": "2026-12-15",
+  "last_price": 572.0,
+  "held_days": 4,
+  "stop_level": 513.8,
+  "unrealized_pct": 1.24,
   "last_day_tomorrow": false
  },
  {
@@ -3001,11 +3007,11 @@
   "earnings_date": null,
   "entry_date": "2026-12-10",
   "entry_price": 1666.0,
-  "last_date": "2026-12-14",
-  "last_price": 1699.0,
-  "held_days": 3,
-  "stop_level": 1621.8,
-  "unrealized_pct": 1.98,
+  "last_date": "2026-12-15",
+  "last_price": 1704.0,
+  "held_days": 4,
+  "stop_level": 1626.1,
+  "unrealized_pct": 2.28,
   "last_day_tomorrow": false
  },
  {
@@ -3033,11 +3039,11 @@
   "earnings_date": null,
   "entry_date": "2026-12-10",
   "entry_price": 7420.0,
-  "last_date": "2026-12-14",
-  "last_price": 7740.0,
-  "held_days": 3,
-  "stop_level": 6812.8,
-  "unrealized_pct": 4.31,
+  "last_date": "2026-12-15",
+  "last_price": 7690.0,
+  "held_days": 4,
+  "stop_level": 6856.8,
+  "unrealized_pct": 3.64,
   "last_day_tomorrow": false
  },
  {
@@ -3137,11 +3143,11 @@
   "earnings_date": null,
   "entry_date": "2026-12-11",
   "entry_price": 3385.0,
-  "last_date": "2026-12-14",
-  "last_price": 3420.0,
-  "held_days": 2,
-  "stop_level": 3069.8,
-  "unrealized_pct": 1.03,
+  "last_date": "2026-12-15",
+  "last_price": 3350.0,
+  "held_days": 3,
+  "stop_level": 3073.6,
+  "unrealized_pct": -1.03,
   "last_day_tomorrow": false
  },
  {
@@ -3169,11 +3175,11 @@
   "earnings_date": null,
   "entry_date": "2026-12-11",
   "entry_price": 1532.0,
-  "last_date": "2026-12-14",
-  "last_price": 1582.0,
-  "held_days": 2,
-  "stop_level": 1418.2,
-  "unrealized_pct": 3.26,
+  "last_date": "2026-12-15",
+  "last_price": 1583.0,
+  "held_days": 3,
+  "stop_level": 1426.8,
+  "unrealized_pct": 3.33,
   "last_day_tomorrow": false
  },
  {
@@ -3201,10 +3207,10 @@
   "earnings_date": null,
   "entry_date": "2026-12-11",
   "entry_price": 4960.0,
-  "last_date": "2026-12-14",
+  "last_date": "2026-12-15",
   "last_price": 5070.0,
-  "held_days": 2,
-  "stop_level": 4635.4,
+  "held_days": 3,
+  "stop_level": 4669.4,
   "unrealized_pct": 2.22,
   "last_day_tomorrow": false
  },
@@ -3233,11 +3239,11 @@
   "earnings_date": null,
   "entry_date": "2026-12-14",
   "entry_price": 1378.0,
-  "last_date": "2026-12-14",
-  "last_price": 1384.0,
-  "held_days": 1,
-  "stop_level": 1305.0,
-  "unrealized_pct": 0.44,
+  "last_date": "2026-12-15",
+  "last_price": 1372.0,
+  "held_days": 2,
+  "stop_level": 1307.9,
+  "unrealized_pct": -0.44,
   "last_day_tomorrow": false
  },
  {
@@ -3247,7 +3253,7 @@
   "signal_date": "2026-12-14",
   "hold": 10,
   "stop": "ma25",
-  "state": "pending_entry",
+  "state": "open",
   "signal": {
    "ticker": "9889.T",
    "name": "ＪＢＣＣホールディングス",
@@ -3262,7 +3268,15 @@
    "atr": 97.47,
    "already_holding": false
   },
-  "earnings_date": null
+  "earnings_date": null,
+  "entry_date": "2026-12-15",
+  "entry_price": 2099.0,
+  "last_date": "2026-12-15",
+  "last_price": 2110.0,
+  "held_days": 1,
+  "stop_level": 2099.4,
+  "unrealized_pct": 0.52,
+  "last_day_tomorrow": false
  },
  {
   "kind": "PULLBACK",
@@ -3271,7 +3285,7 @@
   "signal_date": "2026-12-14",
   "hold": 10,
   "stop": "ma25",
-  "state": "pending_entry",
+  "state": "open",
   "signal": {
    "ticker": "5018.T",
    "name": "ＭＯＲＥＳＣＯ",
@@ -3286,7 +3300,15 @@
    "atr": 120.89,
    "already_holding": false
   },
-  "earnings_date": null
+  "earnings_date": null,
+  "entry_date": "2026-12-15",
+  "entry_price": 2758.0,
+  "last_date": "2026-12-15",
+  "last_price": 2899.0,
+  "held_days": 1,
+  "stop_level": 2792.8,
+  "unrealized_pct": 5.11,
+  "last_day_tomorrow": false
  },
  {
   "kind": "PULLBACK",
@@ -3295,7 +3317,7 @@
   "signal_date": "2026-12-14",
   "hold": 10,
   "stop": "ma25",
-  "state": "pending_entry",
+  "state": "exit_next_open",
   "signal": {
    "ticker": "3397.T",
    "name": "トリドールホールディングス",
@@ -3310,7 +3332,13 @@
    "atr": 166.16,
    "already_holding": false
   },
-  "earnings_date": null
+  "earnings_date": null,
+  "entry_date": "2026-12-15",
+  "entry_price": 5122.0,
+  "last_date": "2026-12-15",
+  "last_price": 5165.0,
+  "held_days": 1,
+  "unrealized_pct": 0.84
  },
  {
   "kind": "PULLBACK",
@@ -3319,7 +3347,7 @@
   "signal_date": "2026-12-14",
   "hold": 10,
   "stop": "ma25",
-  "state": "pending_entry",
+  "state": "exit_next_open",
   "signal": {
    "ticker": "4611.T",
    "name": "大日本塗料",
@@ -3334,7 +3362,13 @@
    "atr": 52.88,
    "already_holding": false
   },
-  "earnings_date": null
+  "earnings_date": null,
+  "entry_date": "2026-12-15",
+  "entry_price": 1786.0,
+  "last_date": "2026-12-15",
+  "last_price": 1833.0,
+  "held_days": 1,
+  "unrealized_pct": 2.63
  },
  {
   "kind": "PULLBACK",
@@ -3343,7 +3377,7 @@
   "signal_date": "2026-12-14",
   "hold": 10,
   "stop": "ma25",
-  "state": "pending_entry",
+  "state": "open",
   "signal": {
    "ticker": "4377.T",
    "name": "ワンキャリア",
@@ -3358,7 +3392,15 @@
    "atr": 97.02,
    "already_holding": false
   },
-  "earnings_date": null
+  "earnings_date": null,
+  "entry_date": "2026-12-15",
+  "entry_price": 2481.0,
+  "last_date": "2026-12-15",
+  "last_price": 2529.0,
+  "held_days": 1,
+  "stop_level": 2488.0,
+  "unrealized_pct": 1.93,
+  "last_day_tomorrow": false
  },
  {
   "kind": "BREAKOUT",
@@ -3367,7 +3409,7 @@
   "signal_date": "2026-12-14",
   "hold": 10,
   "stop": "ma25",
-  "state": "pending_entry",
+  "state": "open",
   "signal": {
    "ticker": "4718.T",
    "name": "早稲田アカデミー",
@@ -3382,7 +3424,15 @@
    "atr": 82.16,
    "already_holding": false
   },
-  "earnings_date": null
+  "earnings_date": null,
+  "entry_date": "2026-12-15",
+  "entry_price": 2994.0,
+  "last_date": "2026-12-15",
+  "last_price": 3045.0,
+  "held_days": 1,
+  "stop_level": 2694.4,
+  "unrealized_pct": 1.7,
+  "last_day_tomorrow": false
  },
  {
   "kind": "BREAKOUT",
@@ -3391,7 +3441,7 @@
   "signal_date": "2026-12-14",
   "hold": 10,
   "stop": "ma25",
-  "state": "pending_entry",
+  "state": "open",
   "signal": {
    "ticker": "9622.T",
    "name": "スペース",
@@ -3406,7 +3456,15 @@
    "atr": 24.6,
    "already_holding": false
   },
-  "earnings_date": null
+  "earnings_date": null,
+  "entry_date": "2026-12-15",
+  "entry_price": 1571.0,
+  "last_date": "2026-12-15",
+  "last_price": 1571.0,
+  "held_days": 1,
+  "stop_level": 1485.0,
+  "unrealized_pct": 0.0,
+  "last_day_tomorrow": false
  },
  {
   "kind": "BREAKOUT",
@@ -3415,7 +3473,7 @@
   "signal_date": "2026-12-14",
   "hold": 10,
   "stop": "ma25",
-  "state": "pending_entry",
+  "state": "open",
   "signal": {
    "ticker": "6191.T",
    "name": "エアトリ",
@@ -3430,7 +3488,15 @@
    "atr": 44.99,
    "already_holding": false
   },
-  "earnings_date": null
+  "earnings_date": null,
+  "entry_date": "2026-12-15",
+  "entry_price": 1715.0,
+  "last_date": "2026-12-15",
+  "last_price": 1725.0,
+  "held_days": 1,
+  "stop_level": 1580.2,
+  "unrealized_pct": 0.58,
+  "last_day_tomorrow": false
  },
  {
   "kind": "BREAKOUT",
@@ -3439,7 +3505,7 @@
   "signal_date": "2026-12-14",
   "hold": 10,
   "stop": "ma25",
-  "state": "pending_entry",
+  "state": "open",
   "signal": {
    "ticker": "3549.T",
    "name": "クスリのアオキホールディングス",
@@ -3452,6 +3518,134 @@
    "ret120_pct": 53.0,
    "vol_ratio": 2.23,
    "atr": 190.32,
+   "already_holding": false
+  },
+  "earnings_date": null,
+  "entry_date": "2026-12-15",
+  "entry_price": 5760.0,
+  "last_date": "2026-12-15",
+  "last_price": 5471.0,
+  "held_days": 1,
+  "stop_level": 5032.7,
+  "unrealized_pct": -5.02,
+  "last_day_tomorrow": false
+ },
+ {
+  "kind": "PULLBACK",
+  "ticker": "3762.T",
+  "name": "テクマトリックス",
+  "signal_date": "2026-12-15",
+  "hold": 10,
+  "stop": "ma25",
+  "state": "pending_entry",
+  "signal": {
+   "ticker": "3762.T",
+   "name": "テクマトリックス",
+   "close": 3210.0,
+   "ma25": 3247.8,
+   "ma75": 2952.7,
+   "rsi": 47.5,
+   "ret1_pct": 0.78,
+   "ret5_pct": -8.55,
+   "ret120_pct": 87.3,
+   "vol_ratio": 0.9,
+   "atr": 157.13,
+   "already_holding": false
+  },
+  "earnings_date": null
+ },
+ {
+  "kind": "PULLBACK",
+  "ticker": "4733.T",
+  "name": "オービックビジネスコンサルタント",
+  "signal_date": "2026-12-15",
+  "hold": 10,
+  "stop": "ma25",
+  "state": "pending_entry",
+  "signal": {
+   "ticker": "4733.T",
+   "name": "オービックビジネスコンサルタント",
+   "close": 10200.0,
+   "ma25": 10462.6,
+   "ma75": 9335.7,
+   "rsi": 46.3,
+   "ret1_pct": 0.34,
+   "ret5_pct": -6.42,
+   "ret120_pct": 73.0,
+   "vol_ratio": 1.08,
+   "atr": 331.8,
+   "already_holding": false
+  },
+  "earnings_date": null
+ },
+ {
+  "kind": "PULLBACK",
+  "ticker": "2531.T",
+  "name": "宝ホールディングス",
+  "signal_date": "2026-12-15",
+  "hold": 10,
+  "stop": "ma25",
+  "state": "pending_entry",
+  "signal": {
+   "ticker": "2531.T",
+   "name": "宝ホールディングス",
+   "close": 2704.0,
+   "ma25": 2749.9,
+   "ma75": 2656.8,
+   "rsi": 47.3,
+   "ret1_pct": 2.44,
+   "ret5_pct": -4.1,
+   "ret120_pct": 20.3,
+   "vol_ratio": 0.8,
+   "atr": 127.59,
+   "already_holding": false
+  },
+  "earnings_date": null
+ },
+ {
+  "kind": "BREAKOUT",
+  "ticker": "3539.T",
+  "name": "ＪＭホールディングス",
+  "signal_date": "2026-12-15",
+  "hold": 10,
+  "stop": "ma25",
+  "state": "pending_entry",
+  "signal": {
+   "ticker": "3539.T",
+   "name": "ＪＭホールディングス",
+   "close": 1697.0,
+   "ma25": 1616.4,
+   "ma75": 1516.7,
+   "rsi": 64.9,
+   "ret1_pct": 7.0,
+   "ret5_pct": 5.34,
+   "ret120_pct": 41.7,
+   "vol_ratio": 3.36,
+   "atr": 45.93,
+   "already_holding": false
+  },
+  "earnings_date": null
+ },
+ {
+  "kind": "BREAKOUT",
+  "ticker": "4771.T",
+  "name": "エフアンドエム",
+  "signal_date": "2026-12-15",
+  "hold": 10,
+  "stop": "ma25",
+  "state": "pending_entry",
+  "signal": {
+   "ticker": "4771.T",
+   "name": "エフアンドエム",
+   "close": 3160.0,
+   "ma25": 2978.5,
+   "ma75": 2797.8,
+   "rsi": 67.8,
+   "ret1_pct": 2.6,
+   "ret5_pct": 4.29,
+   "ret120_pct": 32.8,
+   "vol_ratio": 2.92,
+   "atr": 86.47,
    "already_holding": false
   },
   "earnings_date": null
