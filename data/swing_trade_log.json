@@ -2980,10 +2980,10 @@
   "entry_date": "2026-12-10",
   "entry_price": 668.0,
   "last_date": "2026-12-18",
-  "last_price": NaN,
+  "last_price": 670.0,
   "held_days": 7,
-  "stop_level": null,
-  "unrealized_pct": NaN,
+  "stop_level": 622.0,
+  "unrealized_pct": 0.3,
   "last_day_tomorrow": false
  },
  {
@@ -3180,10 +3180,10 @@
   "entry_date": "2026-12-11",
   "entry_price": 3385.0,
   "last_date": "2026-12-18",
-  "last_price": NaN,
+  "last_price": 3335.0,
   "held_days": 6,
-  "stop_level": null,
-  "unrealized_pct": NaN,
+  "stop_level": 3086.2,
+  "unrealized_pct": -1.48,
   "last_day_tomorrow": false
  },
  {
@@ -3244,10 +3244,10 @@
   "entry_date": "2026-12-11",
   "entry_price": 4960.0,
   "last_date": "2026-12-18",
-  "last_price": NaN,
+  "last_price": 5190.0,
   "held_days": 6,
-  "stop_level": null,
-  "unrealized_pct": NaN,
+  "stop_level": 4749.0,
+  "unrealized_pct": 4.64,
   "last_day_tomorrow": false
  },
  {
@@ -3276,10 +3276,10 @@
   "entry_date": "2026-12-14",
   "entry_price": 1378.0,
   "last_date": "2026-12-18",
-  "last_price": NaN,
+  "last_price": 1351.0,
   "held_days": 5,
-  "stop_level": null,
-  "unrealized_pct": NaN,
+  "stop_level": 1311.5,
+  "unrealized_pct": -1.96,
   "last_day_tomorrow": false
  },
  {
@@ -3308,10 +3308,10 @@
   "entry_date": "2026-12-15",
   "entry_price": 2099.0,
   "last_date": "2026-12-18",
-  "last_price": NaN,
+  "last_price": 2190.0,
   "held_days": 4,
-  "stop_level": null,
-  "unrealized_pct": NaN,
+  "stop_level": 2115.8,
+  "unrealized_pct": 4.34,
   "last_day_tomorrow": false
  },
  {
@@ -3340,10 +3340,10 @@
   "entry_date": "2026-12-15",
   "entry_price": 2758.0,
   "last_date": "2026-12-18",
-  "last_price": NaN,
+  "last_price": 2992.0,
   "held_days": 4,
-  "stop_level": null,
-  "unrealized_pct": NaN,
+  "stop_level": 2801.1,
+  "unrealized_pct": 8.48,
   "last_day_tomorrow": false
  },
  {
@@ -3444,10 +3444,10 @@
   "entry_date": "2026-12-15",
   "entry_price": 2481.0,
   "last_date": "2026-12-18",
-  "last_price": NaN,
+  "last_price": 2577.0,
   "held_days": 4,
-  "stop_level": null,
-  "unrealized_pct": NaN,
+  "stop_level": 2509.8,
+  "unrealized_pct": 3.87,
   "last_day_tomorrow": false
  },
  {
@@ -3476,10 +3476,10 @@
   "entry_date": "2026-12-15",
   "entry_price": 2994.0,
   "last_date": "2026-12-18",
-  "last_price": NaN,
+  "last_price": 3055.0,
   "held_days": 4,
-  "stop_level": null,
-  "unrealized_pct": NaN,
+  "stop_level": 2733.5,
+  "unrealized_pct": 2.04,
   "last_day_tomorrow": false
  },
  {
@@ -3508,10 +3508,10 @@
   "entry_date": "2026-12-15",
   "entry_price": 1571.0,
   "last_date": "2026-12-18",
-  "last_price": NaN,
+  "last_price": 1553.0,
   "held_days": 4,
-  "stop_level": null,
-  "unrealized_pct": NaN,
+  "stop_level": 1503.8,
+  "unrealized_pct": -1.15,
   "last_day_tomorrow": false
  },
  {
@@ -3540,10 +3540,10 @@
   "entry_date": "2026-12-15",
   "entry_price": 1715.0,
   "last_date": "2026-12-18",
-  "last_price": NaN,
+  "last_price": 1746.0,
   "held_days": 4,
-  "stop_level": null,
-  "unrealized_pct": NaN,
+  "stop_level": 1610.2,
+  "unrealized_pct": 1.81,
   "last_day_tomorrow": false
  },
  {
@@ -3744,10 +3744,10 @@
   "entry_date": "2026-12-16",
   "entry_price": 3135.0,
   "last_date": "2026-12-18",
-  "last_price": NaN,
+  "last_price": 3330.0,
   "held_days": 3,
-  "stop_level": null,
-  "unrealized_pct": NaN,
+  "stop_level": 3004.3,
+  "unrealized_pct": 6.22,
   "last_day_tomorrow": false
  },
  {
@@ -3794,6 +3794,164 @@
    "ret120_pct": 41.6,
    "vol_ratio": 2.17,
    "atr": 65.54,
+   "already_holding": false
+  },
+  "earnings_date": null
+ },
+ {
+  "kind": "PULLBACK",
+  "ticker": "3762.T",
+  "name": "テクマトリックス",
+  "signal_date": "2026-12-18",
+  "hold": 10,
+  "stop": "ma25",
+  "state": "pending_entry",
+  "signal": {
+   "ticker": "3762.T",
+   "name": "テクマトリックス",
+   "close": 3180.0,
+   "ma25": 3248.2,
+   "ma75": 2986.2,
+   "rsi": 46.6,
+   "ret1_pct": 0.16,
+   "ret5_pct": -4.22,
+   "ret120_pct": 95.4,
+   "vol_ratio": 0.84,
+   "atr": 146.14,
+   "already_holding": false
+  },
+  "earnings_date": null
+ },
+ {
+  "kind": "PULLBACK",
+  "ticker": "6533.T",
+  "name": "Ｏｒｃｈｅｓｔｒａ　Ｈｏｌｄｉｎｇｓ",
+  "signal_date": "2026-12-18",
+  "hold": 10,
+  "stop": "ma25",
+  "state": "pending_entry",
+  "signal": {
+   "ticker": "6533.T",
+   "name": "Ｏｒｃｈｅｓｔｒａ　Ｈｏｌｄｉｎｇｓ",
+   "close": 2104.0,
+   "ma25": 2150.0,
+   "ma75": 1905.5,
+   "rsi": 47.4,
+   "ret1_pct": 0.57,
+   "ret5_pct": -5.1,
+   "ret120_pct": 68.1,
+   "vol_ratio": 0.68,
+   "atr": 63.06,
+   "already_holding": false
+  },
+  "earnings_date": null
+ },
+ {
+  "kind": "PULLBACK",
+  "ticker": "4507.T",
+  "name": "塩野義製薬",
+  "signal_date": "2026-12-18",
+  "hold": 10,
+  "stop": "ma25",
+  "state": "pending_entry",
+  "signal": {
+   "ticker": "4507.T",
+   "name": "塩野義製薬",
+   "close": 3235.0,
+   "ma25": 3290.1,
+   "ma75": 3039.1,
+   "rsi": 48.0,
+   "ret1_pct": 0.75,
+   "ret5_pct": -3.26,
+   "ret120_pct": 16.3,
+   "vol_ratio": 0.99,
+   "atr": 84.45,
+   "already_holding": false
+  },
+  "earnings_date": null
+ },
+ {
+  "kind": "BREAKOUT",
+  "ticker": "6592.T",
+  "name": "マブチモーター",
+  "signal_date": "2026-12-18",
+  "hold": 10,
+  "stop": "ma25",
+  "state": "pending_entry",
+  "signal": {
+   "ticker": "6592.T",
+   "name": "マブチモーター",
+   "close": 1870.0,
+   "ma25": 1790.4,
+   "ma75": 1756.4,
+   "rsi": 64.2,
+   "ret1_pct": 1.0,
+   "ret5_pct": 3.2,
+   "ret120_pct": 20.1,
+   "vol_ratio": 2.32,
+   "atr": 35.14,
+   "already_holding": false
+  },
+  "earnings_date": null
+ },
+ {
+  "kind": "REVISION",
+  "ticker": "3925.T",
+  "name": "ダブルスタンダード",
+  "signal_date": "2026-12-18",
+  "hold": 10,
+  "stop": "ma25",
+  "state": "pending_entry",
+  "signal": {
+   "ticker": "3925.T",
+   "name": "ダブルスタンダード",
+   "close": 1423.0,
+   "ma25": 1256.5,
+   "ma75": 1293.0,
+   "rsi": 75.1,
+   "ret1_pct": 14.85,
+   "ret5_pct": 14.48,
+   "ret120_pct": 22.1,
+   "vol_ratio": 18.94,
+   "atr": 37.06,
+   "revision": {
+    "item": "営業利益",
+    "change_pct": 14.2,
+    "source": "XBRL",
+    "title": "業績予想の修正に関するお知らせ",
+    "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261214596240.pdf"
+   },
+   "already_holding": false
+  },
+  "earnings_date": null
+ },
+ {
+  "kind": "REVISION",
+  "ticker": "6905.T",
+  "name": "コーセル",
+  "signal_date": "2026-12-18",
+  "hold": 10,
+  "stop": "ma25",
+  "state": "pending_entry",
+  "signal": {
+   "ticker": "6905.T",
+   "name": "コーセル",
+   "close": 1280.0,
+   "ma25": 1178.4,
+   "ma75": 1264.9,
+   "rsi": 64.0,
+   "ret1_pct": 2.65,
+   "ret5_pct": 9.5,
+   "ret120_pct": -11.4,
+   "vol_ratio": 5.68,
+   "atr": 42.91,
+   "revision": {
+    "item": "営業利益",
+    "change_pct": 35.8,
+    "source": "XBRL",
+    "title": "第２四半期（中間期）業績予想と実績との差異および通期業績予想の修正に関するお知らせ",
+    "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261217598106.pdf"
+   },
    "already_holding": false
   },
   "earnings_date": null
