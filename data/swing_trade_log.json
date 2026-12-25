@@ -3305,7 +3305,7 @@
   "signal_date": "2026-12-11",
   "hold": 10,
   "stop": "ma25",
-  "state": "open",
+  "state": "closed",
   "signal": {
    "ticker": "4914.T",
    "name": "高砂香料工業",
@@ -3323,12 +3323,18 @@
   "earnings_date": null,
   "entry_date": "2026-12-14",
   "entry_price": 1378.0,
-  "last_date": "2026-12-24",
+  "last_date": "2026-12-25",
   "last_price": NaN,
-  "held_days": 9,
+  "held_days": 10,
   "stop_level": null,
   "unrealized_pct": NaN,
-  "last_day_tomorrow": true
+  "last_day_tomorrow": true,
+  "exit_date": "2026-12-25",
+  "exit_price": NaN,
+  "exit_reason": "保有10営業日目の引け",
+  "return_pct": NaN,
+  "market_return_pct": 4.74,
+  "excess_pct": NaN
  },
  {
   "kind": "PULLBACK",
@@ -3355,12 +3361,12 @@
   "earnings_date": null,
   "entry_date": "2026-12-15",
   "entry_price": 2099.0,
-  "last_date": "2026-12-24",
+  "last_date": "2026-12-25",
   "last_price": NaN,
-  "held_days": 8,
+  "held_days": 9,
   "stop_level": null,
   "unrealized_pct": NaN,
-  "last_day_tomorrow": false
+  "last_day_tomorrow": true
  },
  {
   "kind": "PULLBACK",
@@ -3387,12 +3393,12 @@
   "earnings_date": null,
   "entry_date": "2026-12-15",
   "entry_price": 2758.0,
-  "last_date": "2026-12-24",
+  "last_date": "2026-12-25",
   "last_price": NaN,
-  "held_days": 8,
+  "held_days": 9,
   "stop_level": null,
   "unrealized_pct": NaN,
-  "last_day_tomorrow": false
+  "last_day_tomorrow": true
  },
  {
   "kind": "PULLBACK",
@@ -3491,12 +3497,12 @@
   "earnings_date": null,
   "entry_date": "2026-12-15",
   "entry_price": 2481.0,
-  "last_date": "2026-12-24",
+  "last_date": "2026-12-25",
   "last_price": NaN,
-  "held_days": 8,
+  "held_days": 9,
   "stop_level": null,
   "unrealized_pct": NaN,
-  "last_day_tomorrow": false
+  "last_day_tomorrow": true
  },
  {
   "kind": "BREAKOUT",
@@ -3523,12 +3529,12 @@
   "earnings_date": null,
   "entry_date": "2026-12-15",
   "entry_price": 2994.0,
-  "last_date": "2026-12-24",
+  "last_date": "2026-12-25",
   "last_price": NaN,
-  "held_days": 8,
+  "held_days": 9,
   "stop_level": null,
   "unrealized_pct": NaN,
-  "last_day_tomorrow": false
+  "last_day_tomorrow": true
  },
  {
   "kind": "BREAKOUT",
@@ -3555,12 +3561,12 @@
   "earnings_date": null,
   "entry_date": "2026-12-15",
   "entry_price": 1571.0,
-  "last_date": "2026-12-24",
+  "last_date": "2026-12-25",
   "last_price": NaN,
-  "held_days": 8,
+  "held_days": 9,
   "stop_level": null,
   "unrealized_pct": NaN,
-  "last_day_tomorrow": false
+  "last_day_tomorrow": true
  },
  {
   "kind": "BREAKOUT",
@@ -3587,12 +3593,12 @@
   "earnings_date": null,
   "entry_date": "2026-12-15",
   "entry_price": 1715.0,
-  "last_date": "2026-12-24",
+  "last_date": "2026-12-25",
   "last_price": NaN,
-  "held_days": 8,
+  "held_days": 9,
   "stop_level": null,
   "unrealized_pct": NaN,
-  "last_day_tomorrow": false
+  "last_day_tomorrow": true
  },
  {
   "kind": "BREAKOUT",
@@ -3619,12 +3625,12 @@
   "earnings_date": null,
   "entry_date": "2026-12-15",
   "entry_price": 5760.0,
-  "last_date": "2026-12-24",
+  "last_date": "2026-12-25",
   "last_price": NaN,
-  "held_days": 8,
+  "held_days": 9,
   "stop_level": null,
   "unrealized_pct": NaN,
-  "last_day_tomorrow": false
+  "last_day_tomorrow": true
  },
  {
   "kind": "PULLBACK",
@@ -3759,9 +3765,9 @@
   "earnings_date": null,
   "entry_date": "2026-12-16",
   "entry_price": 1693.0,
-  "last_date": "2026-12-24",
+  "last_date": "2026-12-25",
   "last_price": NaN,
-  "held_days": 7,
+  "held_days": 8,
   "stop_level": null,
   "unrealized_pct": NaN,
   "last_day_tomorrow": false
@@ -3791,9 +3797,9 @@
   "earnings_date": null,
   "entry_date": "2026-12-16",
   "entry_price": 3135.0,
-  "last_date": "2026-12-24",
+  "last_date": "2026-12-25",
   "last_price": NaN,
-  "held_days": 7,
+  "held_days": 8,
   "stop_level": null,
   "unrealized_pct": NaN,
   "last_day_tomorrow": false
@@ -3858,9 +3864,9 @@
   "earnings_date": null,
   "entry_date": "2026-12-21",
   "entry_price": 2000.0,
-  "last_date": "2026-12-24",
+  "last_date": "2026-12-25",
   "last_price": NaN,
-  "held_days": 4,
+  "held_days": 5,
   "stop_level": null,
   "unrealized_pct": NaN,
   "last_day_tomorrow": false
@@ -3998,9 +4004,9 @@
   "earnings_date": null,
   "entry_date": "2026-12-21",
   "entry_price": 1883.0,
-  "last_date": "2026-12-24",
+  "last_date": "2026-12-25",
   "last_price": NaN,
-  "held_days": 4,
+  "held_days": 5,
   "stop_level": null,
   "unrealized_pct": NaN,
   "last_day_tomorrow": false
@@ -4037,9 +4043,9 @@
   "earnings_date": null,
   "entry_date": "2026-12-21",
   "entry_price": 1437.0,
-  "last_date": "2026-12-24",
+  "last_date": "2026-12-25",
   "last_price": NaN,
-  "held_days": 4,
+  "held_days": 5,
   "stop_level": null,
   "unrealized_pct": NaN,
   "last_day_tomorrow": false
@@ -4076,9 +4082,9 @@
   "earnings_date": null,
   "entry_date": "2026-12-21",
   "entry_price": 1292.0,
-  "last_date": "2026-12-24",
+  "last_date": "2026-12-25",
   "last_price": NaN,
-  "held_days": 4,
+  "held_days": 5,
   "stop_level": null,
   "unrealized_pct": NaN,
   "last_day_tomorrow": false
