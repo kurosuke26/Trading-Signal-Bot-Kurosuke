@@ -3789,7 +3789,7 @@
   "signal_date": "2026-12-15",
   "hold": 10,
   "stop": "ma25",
-  "state": "open",
+  "state": "closed",
   "signal": {
    "ticker": "3539.T",
    "name": "ＪＭホールディングス",
@@ -3807,12 +3807,18 @@
   "earnings_date": null,
   "entry_date": "2026-12-16",
   "entry_price": 1693.0,
-  "last_date": "2026-12-28",
+  "last_date": "2026-12-29",
   "last_price": NaN,
-  "held_days": 9,
+  "held_days": 10,
   "stop_level": null,
   "unrealized_pct": NaN,
-  "last_day_tomorrow": true
+  "last_day_tomorrow": true,
+  "exit_date": "2026-12-29",
+  "exit_price": NaN,
+  "exit_reason": "保有10営業日目の引け",
+  "return_pct": NaN,
+  "market_return_pct": 3.5,
+  "excess_pct": NaN
  },
  {
   "kind": "BREAKOUT",
@@ -3821,7 +3827,7 @@
   "signal_date": "2026-12-15",
   "hold": 10,
   "stop": "ma25",
-  "state": "open",
+  "state": "closed",
   "signal": {
    "ticker": "4771.T",
    "name": "エフアンドエム",
@@ -3839,12 +3845,18 @@
   "earnings_date": null,
   "entry_date": "2026-12-16",
   "entry_price": 3135.0,
-  "last_date": "2026-12-28",
+  "last_date": "2026-12-29",
   "last_price": NaN,
-  "held_days": 9,
+  "held_days": 10,
   "stop_level": null,
   "unrealized_pct": NaN,
-  "last_day_tomorrow": true
+  "last_day_tomorrow": true,
+  "exit_date": "2026-12-29",
+  "exit_price": NaN,
+  "exit_reason": "保有10営業日目の引け",
+  "return_pct": NaN,
+  "market_return_pct": 3.5,
+  "excess_pct": NaN
  },
  {
   "kind": "PULLBACK",
@@ -3906,9 +3918,9 @@
   "earnings_date": null,
   "entry_date": "2026-12-21",
   "entry_price": 2000.0,
-  "last_date": "2026-12-28",
+  "last_date": "2026-12-29",
   "last_price": NaN,
-  "held_days": 6,
+  "held_days": 7,
   "stop_level": null,
   "unrealized_pct": NaN,
   "last_day_tomorrow": false
@@ -4045,10 +4057,10 @@
   },
   "earnings_date": null,
   "entry_date": "2026-12-21",
-  "entry_price": 1883.0,
-  "last_date": "2026-12-28",
+  "entry_price": 1847.93,
+  "last_date": "2026-12-29",
   "last_price": NaN,
-  "held_days": 6,
+  "held_days": 7,
   "stop_level": null,
   "unrealized_pct": NaN,
   "last_day_tomorrow": false
@@ -4085,9 +4097,9 @@
   "earnings_date": null,
   "entry_date": "2026-12-21",
   "entry_price": 1437.0,
-  "last_date": "2026-12-28",
+  "last_date": "2026-12-29",
   "last_price": NaN,
-  "held_days": 6,
+  "held_days": 7,
   "stop_level": null,
   "unrealized_pct": NaN,
   "last_day_tomorrow": false
@@ -4124,9 +4136,9 @@
   "earnings_date": null,
   "entry_date": "2026-12-21",
   "entry_price": 1292.0,
-  "last_date": "2026-12-28",
+  "last_date": "2026-12-29",
   "last_price": NaN,
-  "held_days": 6,
+  "held_days": 7,
   "stop_level": null,
   "unrealized_pct": NaN,
   "last_day_tomorrow": false
@@ -4138,7 +4150,7 @@
   "signal_date": "2026-12-25",
   "hold": 10,
   "stop": "ma25",
-  "state": "pending_entry",
+  "state": "closed",
   "signal": {
    "ticker": "6947.T",
    "name": "図研",
@@ -4153,7 +4165,18 @@
    "atr": 156.14,
    "already_holding": false
   },
-  "earnings_date": null
+  "earnings_date": null,
+  "entry_date": "2026-12-28",
+  "entry_price": 5620.0,
+  "last_date": "2026-12-29",
+  "last_price": NaN,
+  "exit_date": "2026-12-29",
+  "exit_price": NaN,
+  "exit_reason": "終値が25日線割れの基準を下回った→翌営業日の始値",
+  "held_days": 2,
+  "return_pct": NaN,
+  "market_return_pct": 0.42,
+  "excess_pct": NaN
  },
  {
   "kind": "BREAKOUT",
@@ -4162,7 +4185,7 @@
   "signal_date": "2026-12-25",
   "hold": 10,
   "stop": "ma25",
-  "state": "pending_entry",
+  "state": "open",
   "signal": {
    "ticker": "7921.T",
    "name": "ＴＡＫＡＲＡ　＆　ＣＯＭＰＡＮＹ",
@@ -4177,7 +4200,15 @@
    "atr": 42.48,
    "already_holding": false
   },
-  "earnings_date": null
+  "earnings_date": null,
+  "entry_date": "2026-12-28",
+  "entry_price": 1580.0,
+  "last_date": "2026-12-29",
+  "last_price": NaN,
+  "held_days": 2,
+  "stop_level": null,
+  "unrealized_pct": NaN,
+  "last_day_tomorrow": false
  },
  {
   "kind": "BREAKOUT",
@@ -4186,7 +4217,7 @@
   "signal_date": "2026-12-25",
   "hold": 10,
   "stop": "ma25",
-  "state": "pending_entry",
+  "state": "open",
   "signal": {
    "ticker": "4886.T",
    "name": "あすか製薬ホールディングス",
@@ -4201,7 +4232,15 @@
    "atr": 52.1,
    "already_holding": false
   },
-  "earnings_date": null
+  "earnings_date": null,
+  "entry_date": "2026-12-28",
+  "entry_price": 2252.0,
+  "last_date": "2026-12-29",
+  "last_price": NaN,
+  "held_days": 2,
+  "stop_level": null,
+  "unrealized_pct": NaN,
+  "last_day_tomorrow": false
  },
  {
   "kind": "BREAKOUT",
@@ -4210,7 +4249,7 @@
   "signal_date": "2026-12-25",
   "hold": 10,
   "stop": "ma25",
-  "state": "pending_entry",
+  "state": "open",
   "signal": {
    "ticker": "6167.T",
    "name": "冨士ダイス",
@@ -4225,7 +4264,15 @@
    "atr": 38.0,
    "already_holding": false
   },
-  "earnings_date": null
+  "earnings_date": null,
+  "entry_date": "2026-12-28",
+  "entry_price": 1275.0,
+  "last_date": "2026-12-29",
+  "last_price": NaN,
+  "held_days": 2,
+  "stop_level": null,
+  "unrealized_pct": NaN,
+  "last_day_tomorrow": false
  },
  {
   "kind": "BREAKOUT",
@@ -4234,7 +4281,7 @@
   "signal_date": "2026-12-25",
   "hold": 10,
   "stop": "ma25",
-  "state": "pending_entry",
+  "state": "open",
   "signal": {
    "ticker": "5946.T",
    "name": "長府製作所",
@@ -4249,7 +4296,15 @@
    "atr": 26.06,
    "already_holding": false
   },
-  "earnings_date": null
+  "earnings_date": null,
+  "entry_date": "2026-12-28",
+  "entry_price": 2078.68,
+  "last_date": "2026-12-29",
+  "last_price": NaN,
+  "held_days": 2,
+  "stop_level": null,
+  "unrealized_pct": NaN,
+  "last_day_tomorrow": false
  },
  {
   "kind": "BREAKOUT",
@@ -4258,7 +4313,7 @@
   "signal_date": "2026-12-25",
   "hold": 10,
   "stop": "ma25",
-  "state": "pending_entry",
+  "state": "open",
   "signal": {
    "ticker": "8793.T",
    "name": "ＮＥＣキャピタルソリューション",
@@ -4273,6 +4328,14 @@
    "atr": 56.4,
    "already_holding": false
   },
-  "earnings_date": null
+  "earnings_date": null,
+  "entry_date": "2026-12-28",
+  "entry_price": 4325.0,
+  "last_date": "2026-12-29",
+  "last_price": NaN,
+  "held_days": 2,
+  "stop_level": null,
+  "unrealized_pct": NaN,
+  "last_day_tomorrow": false
  }
 ]
