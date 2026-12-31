@@ -1,10 +1,10 @@
 {
- "generated_at_utc": "2026-12-30T17:24:31.462896+00:00",
+ "generated_at_utc": "2026-12-31T17:41:12.470507+00:00",
  "date": "2026-12-30",
  "regime": {
   "date": "2026-12-30",
   "ok": true,
-  "index_vs_ma75_pct": 2.06
+  "index_vs_ma75_pct": 2.24
  },
  "tdnet": {
   "revision_disclosures": 4,
@@ -36,8 +36,84 @@
     "regime": false
    },
    "skipped_by_regime": false,
-   "total_hits": 0,
-   "top": []
+   "total_hits": 6,
+   "top": [
+    {
+     "ticker": "4662.T",
+     "name": "フォーカスシステムズ",
+     "close": 1970.0,
+     "ma25": 1734.8,
+     "ma75": 1685.8,
+     "rsi": 75.4,
+     "ret1_pct": 4.68,
+     "ret5_pct": 10.8,
+     "ret120_pct": 18.7,
+     "vol_ratio": 3.98,
+     "atr": 50.03,
+     "rank": 3.981132075471698,
+     "already_holding": false
+    },
+    {
+     "ticker": "3321.T",
+     "name": "ミタチ産業",
+     "close": 1960.0,
+     "ma25": 1815.5,
+     "ma75": 1688.3,
+     "rsi": 74.2,
+     "ret1_pct": 2.89,
+     "ret5_pct": 4.37,
+     "ret120_pct": 10.3,
+     "vol_ratio": 3.08,
+     "atr": 45.83,
+     "rank": 3.082489146164978,
+     "already_holding": false
+    },
+    {
+     "ticker": "1951.T",
+     "name": "エクシオグループ",
+     "close": 2823.5,
+     "ma25": 2609.2,
+     "ma75": 2536.0,
+     "rsi": 77.5,
+     "ret1_pct": 0.25,
+     "ret5_pct": 5.0,
+     "ret120_pct": 6.4,
+     "vol_ratio": 2.41,
+     "atr": 48.79,
+     "rank": 2.407492184740952,
+     "already_holding": false
+    },
+    {
+     "ticker": "4481.T",
+     "name": "ベース",
+     "close": 3585.0,
+     "ma25": 3391.8,
+     "ma75": 3200.4,
+     "rsi": 73.4,
+     "ret1_pct": 1.7,
+     "ret5_pct": 4.41,
+     "ret120_pct": 24.2,
+     "vol_ratio": 2.13,
+     "atr": 62.24,
+     "rank": 2.1266938121620718,
+     "already_holding": false
+    },
+    {
+     "ticker": "2918.T",
+     "name": "わらべや日洋ホールディングス",
+     "close": 2845.0,
+     "ma25": 2740.5,
+     "ma75": 2695.7,
+     "rsi": 67.3,
+     "ret1_pct": 0.49,
+     "ret5_pct": 1.9,
+     "ret120_pct": 9.0,
+     "vol_ratio": 2.03,
+     "atr": 39.64,
+     "rank": 2.026853673137775,
+     "already_holding": false
+    }
+   ]
   },
   "REVISION": {
    "label": "③ 上方修正後の継続",
@@ -81,10 +157,10 @@
    "entry_date": "2026-12-21",
    "entry_price": 2000.0,
    "last_date": "2026-12-30",
-   "last_price": NaN,
+   "last_price": 2057.0,
    "held_days": 8,
-   "stop_level": null,
-   "unrealized_pct": NaN,
+   "stop_level": 1878.5,
+   "unrealized_pct": 2.85,
    "last_day_tomorrow": false
   },
   {
@@ -113,10 +189,10 @@
    "entry_date": "2026-12-21",
    "entry_price": 1847.93,
    "last_date": "2026-12-30",
-   "last_price": NaN,
+   "last_price": 1855.5,
    "held_days": 8,
-   "stop_level": null,
-   "unrealized_pct": NaN,
+   "stop_level": 1798.6,
+   "unrealized_pct": 0.41,
    "last_day_tomorrow": false
   },
   {
@@ -152,10 +228,10 @@
    "entry_date": "2026-12-21",
    "entry_price": 1437.0,
    "last_date": "2026-12-30",
-   "last_price": NaN,
+   "last_price": 1440.0,
    "held_days": 8,
-   "stop_level": null,
-   "unrealized_pct": NaN,
+   "stop_level": 1316.0,
+   "unrealized_pct": 0.21,
    "last_day_tomorrow": false
   },
   {
@@ -191,10 +267,10 @@
    "entry_date": "2026-12-21",
    "entry_price": 1292.0,
    "last_date": "2026-12-30",
-   "last_price": NaN,
+   "last_price": 1251.0,
    "held_days": 8,
-   "stop_level": null,
-   "unrealized_pct": NaN,
+   "stop_level": 1206.6,
+   "unrealized_pct": -3.17,
    "last_day_tomorrow": false
   },
   {
@@ -223,10 +299,10 @@
    "entry_date": "2026-12-28",
    "entry_price": 1580.0,
    "last_date": "2026-12-30",
-   "last_price": NaN,
+   "last_price": 1532.0,
    "held_days": 3,
-   "stop_level": null,
-   "unrealized_pct": NaN,
+   "stop_level": 1429.2,
+   "unrealized_pct": -3.04,
    "last_day_tomorrow": false
   },
   {
@@ -255,10 +331,10 @@
    "entry_date": "2026-12-28",
    "entry_price": 2252.0,
    "last_date": "2026-12-30",
-   "last_price": NaN,
+   "last_price": 2266.0,
    "held_days": 3,
-   "stop_level": null,
-   "unrealized_pct": NaN,
+   "stop_level": 2185.6,
+   "unrealized_pct": 0.62,
    "last_day_tomorrow": false
   },
   {
@@ -287,10 +363,10 @@
    "entry_date": "2026-12-28",
    "entry_price": 1275.0,
    "last_date": "2026-12-30",
-   "last_price": NaN,
+   "last_price": 1266.0,
    "held_days": 3,
-   "stop_level": null,
-   "unrealized_pct": NaN,
+   "stop_level": 1179.7,
+   "unrealized_pct": -0.71,
    "last_day_tomorrow": false
   },
   {
@@ -319,10 +395,10 @@
    "entry_date": "2026-12-28",
    "entry_price": 2078.68,
    "last_date": "2026-12-30",
-   "last_price": NaN,
+   "last_price": 2110.0,
    "held_days": 3,
-   "stop_level": null,
-   "unrealized_pct": NaN,
+   "stop_level": 2025.8,
+   "unrealized_pct": 1.51,
    "last_day_tomorrow": false
   },
   {
@@ -351,14 +427,135 @@
    "entry_date": "2026-12-28",
    "entry_price": 4325.0,
    "last_date": "2026-12-30",
-   "last_price": NaN,
+   "last_price": 4330.0,
    "held_days": 3,
-   "stop_level": null,
-   "unrealized_pct": NaN,
+   "stop_level": 4144.6,
+   "unrealized_pct": 0.12,
    "last_day_tomorrow": false
   }
  ],
- "pending_entry": [],
+ "pending_entry": [
+  {
+   "kind": "BREAKOUT",
+   "ticker": "4662.T",
+   "name": "フォーカスシステムズ",
+   "signal_date": "2026-12-30",
+   "hold": 10,
+   "stop": "ma25",
+   "state": "pending_entry",
+   "signal": {
+    "ticker": "4662.T",
+    "name": "フォーカスシステムズ",
+    "close": 1970.0,
+    "ma25": 1734.8,
+    "ma75": 1685.8,
+    "rsi": 75.4,
+    "ret1_pct": 4.68,
+    "ret5_pct": 10.8,
+    "ret120_pct": 18.7,
+    "vol_ratio": 3.98,
+    "atr": 50.03,
+    "already_holding": false
+   },
+   "earnings_date": null
+  },
+  {
+   "kind": "BREAKOUT",
+   "ticker": "3321.T",
+   "name": "ミタチ産業",
+   "signal_date": "2026-12-30",
+   "hold": 10,
+   "stop": "ma25",
+   "state": "pending_entry",
+   "signal": {
+    "ticker": "3321.T",
+    "name": "ミタチ産業",
+    "close": 1960.0,
+    "ma25": 1815.5,
+    "ma75": 1688.3,
+    "rsi": 74.2,
+    "ret1_pct": 2.89,
+    "ret5_pct": 4.37,
+    "ret120_pct": 10.3,
+    "vol_ratio": 3.08,
+    "atr": 45.83,
+    "already_holding": false
+   },
+   "earnings_date": null
+  },
+  {
+   "kind": "BREAKOUT",
+   "ticker": "1951.T",
+   "name": "エクシオグループ",
+   "signal_date": "2026-12-30",
+   "hold": 10,
+   "stop": "ma25",
+   "state": "pending_entry",
+   "signal": {
+    "ticker": "1951.T",
+    "name": "エクシオグループ",
+    "close": 2823.5,
+    "ma25": 2609.2,
+    "ma75": 2536.0,
+    "rsi": 77.5,
+    "ret1_pct": 0.25,
+    "ret5_pct": 5.0,
+    "ret120_pct": 6.4,
+    "vol_ratio": 2.41,
+    "atr": 48.79,
+    "already_holding": false
+   },
+   "earnings_date": null
+  },
+  {
+   "kind": "BREAKOUT",
+   "ticker": "4481.T",
+   "name": "ベース",
+   "signal_date": "2026-12-30",
+   "hold": 10,
+   "stop": "ma25",
+   "state": "pending_entry",
+   "signal": {
+    "ticker": "4481.T",
+    "name": "ベース",
+    "close": 3585.0,
+    "ma25": 3391.8,
+    "ma75": 3200.4,
+    "rsi": 73.4,
+    "ret1_pct": 1.7,
+    "ret5_pct": 4.41,
+    "ret120_pct": 24.2,
+    "vol_ratio": 2.13,
+    "atr": 62.24,
+    "already_holding": false
+   },
+   "earnings_date": null
+  },
+  {
+   "kind": "BREAKOUT",
+   "ticker": "2918.T",
+   "name": "わらべや日洋ホールディングス",
+   "signal_date": "2026-12-30",
+   "hold": 10,
+   "stop": "ma25",
+   "state": "pending_entry",
+   "signal": {
+    "ticker": "2918.T",
+    "name": "わらべや日洋ホールディングス",
+    "close": 2845.0,
+    "ma25": 2740.5,
+    "ma75": 2695.7,
+    "rsi": 67.3,
+    "ret1_pct": 0.49,
+    "ret5_pct": 1.9,
+    "ret120_pct": 9.0,
+    "vol_ratio": 2.03,
+    "atr": 39.64,
+    "already_holding": false
+   },
+   "earnings_date": null
+  }
+ ],
  "performance": {
   "PULLBACK": {
    "label": "① 上昇トレンドの押し目買い",
@@ -374,7 +571,7 @@
    "label": "② 高値ブレイク",
    "closed": 41,
    "open": 7,
-   "pending_entry": 0,
+   "pending_entry": 5,
    "win_rate_pct": 19.5,
    "avg_return_pct": NaN,
    "payoff_ratio": 1.34,
