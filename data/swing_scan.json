@@ -1,13 +1,13 @@
 {
- "generated_at_utc": "2026-12-31T17:41:12.470507+00:00",
+ "generated_at_utc": "2027-01-01T18:16:02.852113+00:00",
  "date": "2026-12-30",
  "regime": {
   "date": "2026-12-30",
   "ok": true,
-  "index_vs_ma75_pct": 2.24
+  "index_vs_ma75_pct": 2.23
  },
  "tdnet": {
-  "revision_disclosures": 4,
+  "revision_disclosures": 1,
   "failed_days": 0
  },
  "earnings": {
@@ -51,7 +51,7 @@
      "vol_ratio": 3.98,
      "atr": 50.03,
      "rank": 3.981132075471698,
-     "already_holding": false
+     "already_holding": true
     },
     {
      "ticker": "3321.T",
@@ -66,7 +66,7 @@
      "vol_ratio": 3.08,
      "atr": 45.83,
      "rank": 3.082489146164978,
-     "already_holding": false
+     "already_holding": true
     },
     {
      "ticker": "1951.T",
@@ -81,7 +81,7 @@
      "vol_ratio": 2.41,
      "atr": 48.79,
      "rank": 2.407492184740952,
-     "already_holding": false
+     "already_holding": true
     },
     {
      "ticker": "4481.T",
@@ -96,7 +96,7 @@
      "vol_ratio": 2.13,
      "atr": 62.24,
      "rank": 2.1266938121620718,
-     "already_holding": false
+     "already_holding": true
     },
     {
      "ticker": "2918.T",
@@ -111,7 +111,7 @@
      "vol_ratio": 2.03,
      "atr": 39.64,
      "rank": 2.026853673137775,
-     "already_holding": false
+     "already_holding": true
     }
    ]
   },
